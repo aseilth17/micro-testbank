@@ -1,0 +1,1924 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنك أسئلة مبادئ الاقتصاد الجزئي | جامعة جدة</title>
+  <!-- Google Fonts: Cairo (Arabic) & Inter (English/Math) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            arabic: ['Cairo', 'sans-serif'],
+            english: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+            },
+            tealaccent: {
+              500: '#14b8a6',
+              600: '#0d9488',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --q-font-scale: 1;
+      --svg-bg: #ffffff;
+      --svg-axis: #334155;
+      --svg-grid: #e2e8f0;
+      --svg-text: #0f172a;
+      --svg-muted: #64748b;
+      --svg-curve-d: #2563eb;
+      --svg-curve-s: #0d9488;
+      --svg-accent: #e11d48;
+      --svg-fill-cs: rgba(37, 99, 235, 0.10);
+      --svg-fill-ps: rgba(13, 148, 136, 0.10);
+    }
+    html.dark {
+      --svg-bg: #0f172a;
+      --svg-axis: #cbd5e1;
+      --svg-grid: #334155;
+      --svg-text: #f1f5f9;
+      --svg-muted: #94a3b8;
+      --svg-curve-d: #60a5fa;
+      --svg-curve-s: #2dd4bf;
+      --svg-accent: #fb7185;
+      --svg-fill-cs: rgba(96, 165, 250, 0.15);
+      --svg-fill-ps: rgba(45, 212, 191, 0.15);
+    }
+    body {
+      font-family: 'Cairo', sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .en-text {
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      text-align: left;
+    }
+    .q-scale-text {
+      font-size: calc(1.03rem * var(--q-font-scale));
+      line-height: 1.65;
+    }
+    .q-scale-opt {
+      font-size: calc(0.95rem * var(--q-font-scale));
+      line-height: 1.5;
+    }
+    .q-scale-ar {
+      font-size: calc(0.92rem * var(--q-font-scale));
+      line-height: 1.65;
+    }
+    /* Custom scrollbar for horizontal tabs */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .svg-figure-box svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-[#0F172A] dark:bg-[#0F172A] dark:text-[#F1F5F9] min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-[#1E293B]/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-700 shadow-sm">
+    <div class="max-w-[980px] mx-auto px-3 sm:px-5 py-2.5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <!-- Brand / Title -->
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-teal-600 flex items-center justify-center text-white font-bold shadow-sm shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-sm sm:text-base font-extrabold leading-tight text-slate-900 dark:text-white">مبادئ الاقتصاد الجزئي</h1>
+            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">جامعة جدة • كلية الأعمال • 236 سؤال</p>
+          </div>
+        </div>
+
+        <!-- Global Controls -->
+        <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+          <!-- Translation Toggle -->
+          <button id="btnToggleGlobalAr" onclick="toggleGlobalTranslation()" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition flex items-center gap-1.5" title="إظهار أو إخفاء الترجمة العربية">
+            <span id="globalArDot" class="w-2 h-2 rounded-full bg-teal-500"></span>
+            <span id="globalArLabel">الترجمة: مفعلة</span>
+          </button>
+
+          <!-- Font Size Controls -->
+          <div class="flex items-center rounded-lg border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 overflow-hidden" dir="ltr">
+            <button onclick="changeFontScale(-0.1)" class="px-2 py-1.5 text-xs font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition" title="تصغير الخط">A-</button>
+            <button onclick="resetFontScale()" class="px-2 py-1.5 text-xs font-bold border-x border-slate-200 dark:border-slate-600 hover:bg-slate-200 dark:hover:bg-slate-700 transition" title="الحجم الافتراضي">A</button>
+            <button onclick="changeFontScale(0.1)" class="px-2 py-1.5 text-xs font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition" title="تكبير الخط">A+</button>
+          </div>
+
+          <!-- Dark/Light Mode Toggle -->
+          <button id="btnThemeToggle" onclick="toggleTheme()" class="p-2 rounded-lg border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 transition" title="تبديل النظام الليلي / النهاري">
+            <svg id="iconSun" class="w-4 h-4 hidden text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/>
+            </svg>
+            <svg id="iconMoon" class="w-4 h-4 text-slate-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs (5 Tabs) -->
+      <nav class="mt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="mainTabs">
+        <button data-tab="ch3" onclick="switchTab('ch3')" class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+          الوحدة 3 <span class="opacity-75 font-normal">(55)</span>
+        </button>
+        <button data-tab="ch4" onclick="switchTab('ch4')" class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+          الوحدة 4 <span class="opacity-75 font-normal">(86)</span>
+        </button>
+        <button data-tab="ch5" onclick="switchTab('ch5')" class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+          الوحدة 5 <span class="opacity-75 font-normal">(95)</span>
+        </button>
+        <button data-tab="all" onclick="switchTab('all')" class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap">
+          كل الأسئلة <span class="opacity-75 font-normal">(236)</span>
+        </button>
+        <button data-tab="final" onclick="switchTab('final')" class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap flex items-center gap-1.5">
+          <span>🎯</span> محاكي الفاينل <span class="opacity-85 font-normal">(40)</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-[980px] w-full mx-auto px-3 sm:px-5 py-5 flex-1">
+    <!-- Practice View (Ch3, Ch4, Ch5, All) -->
+    <section id="practiceView" class="space-y-4">
+      <!-- Section Banner & Quick Stats -->
+      <div class="bg-white dark:bg-[#1E293B] rounded-2xl border border-slate-200 dark:border-slate-700 p-4 sm:p-5 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 id="sectionTitle" class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white"></h2>
+            <p id="sectionSubtitle" class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5"></p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="togglePracticeShuffle()" id="btnPracticeShuffle" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-600 transition">
+              🔀 خلط الأسئلة
+            </button>
+            <button onclick="openScoreModal()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 hover:bg-blue-700 text-white shadow-sm transition">
+              📊 عرض الدرجة
+            </button>
+            <button onclick="copyPracticeMistakes()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-teal-600 hover:bg-teal-700 text-white shadow-sm transition">
+              📋 نسخ أغلاطي
+            </button>
+            <button onclick="confirmResetPractice()" class="px-3 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/50 text-rose-600 dark:text-rose-400 border border-rose-200 dark:border-rose-800 transition">
+              🔄 إعادة تعيين
+            </button>
+          </div>
+        </div>
+
+        <!-- Mini Progress Bar -->
+        <div class="mt-4">
+          <div class="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">
+            <span id="practiceProgressText">تم حل 0 من 0</span>
+            <span id="practiceAccuracyText">الدقة: 0%</span>
+          </div>
+          <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+            <div id="practiceProgressBar" class="h-full bg-gradient-to-l from-blue-600 to-teal-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Filters & Search -->
+        <div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-700/70 space-y-3">
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <!-- Search Input -->
+            <div class="relative flex-1">
+              <input type="text" id="practiceSearch" oninput="onPracticeFilterChange()" placeholder="ابحث في الأسئلة (عربي أو إنجليزي)..." class="w-full pl-3 pr-9 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-600 focus:outline-none focus:ring-2 focus:ring-blue-500 text-slate-900 dark:text-white placeholder-slate-400" />
+              <svg class="w-4 h-4 text-slate-400 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/>
+              </svg>
+            </div>
+            <!-- Chapter Filter (Only in ALL tab) -->
+            <select id="allChapterFilter" onchange="onPracticeFilterChange()" class="hidden px-3 py-2 rounded-xl text-sm font-semibold bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="all">جميع الوحدات</option>
+              <option value="3">الوحدة 3 (55)</option>
+              <option value="4">الوحدة 4 (86)</option>
+              <option value="5">الوحدة 5 (95)</option>
+            </select>
+          </div>
+
+          <!-- Type / Status Filter Pills -->
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-1.5" id="practiceFilterPills">
+              <button data-filter="all" onclick="setPracticeFilter('all')" class="filter-pill px-3 py-1.5 rounded-lg text-xs font-bold transition">الكل</button>
+              <button data-filter="tf" onclick="setPracticeFilter('tf')" class="filter-pill px-3 py-1.5 rounded-lg text-xs font-bold transition">صح وخطأ (T/F)</button>
+              <button data-filter="mcq" onclick="setPracticeFilter('mcq')" class="filter-pill px-3 py-1.5 rounded-lg text-xs font-bold transition">اختيار متعدد (MCQ)</button>
+              <button data-filter="unanswered" onclick="setPracticeFilter('unanswered')" class="filter-pill px-3 py-1.5 rounded-lg text-xs font-bold transition">غير المحلولة</button>
+              <button data-filter="wrong" onclick="setPracticeFilter('wrong')" class="filter-pill px-3 py-1.5 rounded-lg text-xs font-bold transition">أغلاطي فقط</button>
+            </div>
+
+            <!-- Page Size Toggle -->
+            <div class="flex items-center gap-1.5 text-xs">
+              <span class="text-slate-500 dark:text-slate-400">العرض:</span>
+              <button id="btnShowPaged" onclick="setPracticeShowAll(false)" class="px-2.5 py-1 rounded-lg font-bold transition">20 / صفحة</button>
+              <button id="btnShowAll" onclick="setPracticeShowAll(true)" class="px-2.5 py-1 rounded-lg font-bold transition">عرض الكل</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Questions List -->
+      <div id="practiceQuestionsContainer" class="space-y-4"></div>
+
+      <!-- Pagination Controls -->
+      <div id="practicePagination" class="hidden flex items-center justify-center gap-2 pt-2"></div>
+    </section>
+
+    <!-- Final Exam Simulator View -->
+    <section id="finalView" class="hidden space-y-4">
+      <!-- Simulator Control Card -->
+      <div class="bg-white dark:bg-[#1E293B] rounded-2xl border border-slate-200 dark:border-slate-700 p-4 sm:p-5 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300">محاكي الاختبار النهائي</span>
+              <span id="finalSeenBadge" class="text-xs text-slate-500 dark:text-slate-400"></span>
+            </div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white mt-1">اختبار تجريبي من 40 سؤال</h2>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">توزيع متوازن من الوحدات (3 و 4 و 5) مع خلط ذكي لا يكرر الأسئلة حتى تنتهي جميع الـ 236 سؤالاً.</p>
+          </div>
+
+          <!-- Simulator Action Buttons -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="startNewFinalExam()" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 hover:bg-blue-700 text-white shadow-sm transition flex items-center gap-1.5">
+              🔀 خلط وجلب 40 سؤال جديد
+            </button>
+            <button onclick="retrySameFinalExam()" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-slate-600 transition flex items-center gap-1.5">
+              🔁 إعادة نفس الـ 40 سؤال
+            </button>
+          </div>
+        </div>
+
+        <!-- Mode Toggle, Timer, Progress -->
+        <div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-700/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">وضع التصحيح:</span>
+            <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 border border-slate-200 dark:border-slate-700">
+              <button id="btnModeSubmit" onclick="setFinalMode('submit')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition">تسليم في النهاية (مثل الفاينل)</button>
+              <button id="btnModeInstant" onclick="setFinalMode('instant')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition">تصحيح فوري</button>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 text-xs sm:text-sm font-bold">
+            <div class="flex items-center gap-1.5 text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 px-3 py-1.5 rounded-xl">
+              <span>⏱️</span>
+              <span id="finalTimer" class="en-text">00:00</span>
+            </div>
+            <div class="text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/40 px-3 py-1.5 rounded-xl">
+              <span id="finalProgressCount">0 / 40</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="mt-3 w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+          <div id="finalProgressBar" class="h-full bg-gradient-to-l from-blue-600 to-teal-500 transition-all duration-300" style="width: 0%"></div>
+        </div>
+
+        <!-- Interactive Question Map (1-40) -->
+        <div class="mt-4">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">خريطة الأسئلة (اضغط للانتقال السريع):</span>
+            <button onclick="submitFinalExam()" id="btnSubmitFinalTop" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-700 text-white shadow-sm transition">
+              ✅ تسليم الاختبار وعرض الدرجة
+            </button>
+          </div>
+          <div id="finalQuestionMap" class="grid grid-cols-8 sm:grid-cols-10 md:grid-cols-20 gap-1.5"></div>
+        </div>
+      </div>
+
+      <!-- Final Results Card (Hidden until submitted) -->
+      <div id="finalResultsCard" class="hidden bg-white dark:bg-[#1E293B] rounded-2xl border-2 border-blue-500/30 dark:border-blue-400/30 p-5 sm:p-6 shadow-md space-y-5"></div>
+
+      <!-- Final Questions Container -->
+      <div id="finalQuestionsContainer" class="space-y-4"></div>
+
+      <!-- Bottom Submit Button -->
+      <div id="finalBottomSubmitWrap" class="flex justify-center pt-2 pb-6">
+        <button onclick="submitFinalExam()" class="w-full sm:w-auto px-8 py-3.5 rounded-2xl text-sm sm:text-base font-extrabold bg-gradient-to-l from-blue-600 to-teal-600 hover:from-blue-700 hover:to-teal-700 text-white shadow-lg transition">
+          ✅ تسليم الاختبار وعرض الدرجة النهائية
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 py-4 text-center text-xs text-slate-500 dark:text-slate-400">
+    <p>بنك أسئلة مبادئ الاقتصاد الجزئي • جامعة جدة - كلية الأعمال • بالتوفيق في اختبارك 🎓</p>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="btnScrollTop" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="fixed bottom-5 left-5 z-30 hidden w-11 h-11 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-lg flex items-center justify-center transition" title="العودة للأعلى">
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/>
+    </svg>
+  </button>
+
+  <!-- Score Modal -->
+  <div id="scoreModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-[#1E293B] rounded-2xl border border-slate-200 dark:border-slate-700 max-w-lg w-full p-5 sm:p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-700 pb-3">
+        <h3 class="text-lg font-extrabold text-slate-900 dark:text-white">📊 تقرير الدرجة والأداء</h3>
+        <button onclick="closeScoreModal()" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">✕</button>
+      </div>
+      <div id="scoreModalBody" class="space-y-4"></div>
+      <div class="flex justify-end gap-2 pt-2 border-t border-slate-100 dark:border-slate-700">
+        <button onclick="copyPracticeMistakes(); closeScoreModal();" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-teal-600 hover:bg-teal-700 text-white transition">📋 نسخ أغلاطي</button>
+        <button onclick="closeScoreModal()" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Confirm Modal (No browser confirm/alert) -->
+  <div id="confirmModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-[#1E293B] rounded-2xl border border-slate-200 dark:border-slate-700 max-w-sm w-full p-5 shadow-2xl space-y-4">
+      <h3 id="confirmModalTitle" class="text-base font-extrabold text-slate-900 dark:text-white">تأكيد</h3>
+      <p id="confirmModalMsg" class="text-sm text-slate-600 dark:text-slate-300"></p>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closeConfirmModal()" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">إلغاء</button>
+        <button id="confirmModalYes" class="px-4 py-2 rounded-xl text-xs font-bold bg-rose-600 hover:bg-rose-700 text-white">نعم، متابعة</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs sm:text-sm font-bold shadow-xl transition-all"></div>
+
+  <script>
+    // =========================================================================
+    // 1. INLINE SVG FIGURES & HTML TABLE GENERATORS (Dark-Mode Compatible)
+    // =========================================================================
+    function renderFigure(figId) {
+      if (!figId) return '';
+      const wrap = (title, content) => `
+        <div class="svg-figure-box my-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-700">
+          <div class="text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-2 text-center en-text">${title}</div>
+          ${content}
+        </div>`;
+
+      switch (figId) {
+        case 'ch3_fig1':
+          return wrap('Figure 1: Market for Pencils', `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="60" y1="20" x2="60" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="60" y1="180" x2="330" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="14" y="30" fill="var(--svg-text)" font-size="12" font-weight="700">Price</text>
+              <text x="190" y="208" fill="var(--svg-text)" font-size="12" font-weight="700" text-anchor="middle">Number of pencils (Q)</text>
+              <!-- Price ticks & dashed lines -->
+              <line x1="60" y1="45" x2="290" y2="45" stroke="var(--svg-grid)" stroke-dasharray="4,4"/>
+              <text x="52" y="49" fill="var(--svg-text)" font-size="11" text-anchor="end">$0.55</text>
+              <line x1="60" y1="75" x2="290" y2="75" stroke="var(--svg-accent)" stroke-dasharray="4,4" stroke-width="1.2"/>
+              <text x="52" y="79" fill="var(--svg-text)" font-size="11" text-anchor="end">$0.50</text>
+              <line x1="60" y1="105" x2="290" y2="105" stroke="var(--svg-muted)" stroke-dasharray="4,4" stroke-width="1.2"/>
+              <text x="52" y="109" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">$0.45</text>
+              <line x1="60" y1="135" x2="290" y2="135" stroke="var(--svg-accent)" stroke-dasharray="4,4" stroke-width="1.2"/>
+              <text x="52" y="139" fill="var(--svg-text)" font-size="11" text-anchor="end">$0.40</text>
+              <!-- S1 and D intersecting at (185, 105) -->
+              <line x1="95" y1="165" x2="275" y2="45" stroke="var(--svg-curve-s)" stroke-width="2.5"/>
+              <text x="280" y="48" fill="var(--svg-curve-s)" font-size="12" font-weight="700">S₁</text>
+              <line x1="95" y1="45" x2="275" y2="165" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              <text x="280" y="168" fill="var(--svg-curve-d)" font-size="12" font-weight="700">D</text>
+              <circle cx="185" cy="105" r="4" fill="var(--svg-text)"/>
+              <text x="52" y="185" fill="var(--svg-text)" font-size="11" text-anchor="end">0</text>
+            </svg>`);
+
+        case 'ch3_fig2':
+          return wrap('Figure 2: Consumer & Producer Surplus', `
+            <svg viewBox="0 0 360 230" width="340">
+              <rect width="360" height="230" fill="var(--svg-bg)" rx="8"/>
+              <!-- Shaded areas -->
+              <polygon points="60,30 60,110 200,110" fill="var(--svg-fill-cs)"/>
+              <polygon points="60,110 60,190 200,110" fill="var(--svg-fill-ps)"/>
+              <!-- Axes -->
+              <line x1="60" y1="20" x2="60" y2="195" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="60" y1="195" x2="330" y2="195" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="10" y="25" fill="var(--svg-text)" font-size="11" font-weight="700">Price/unit</text>
+              <text x="200" y="218" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Quantity/time</text>
+              <!-- Dashed lines -->
+              <line x1="60" y1="70" x2="130" y2="70" stroke="var(--svg-muted)" stroke-dasharray="4,3"/>
+              <line x1="60" y1="110" x2="200" y2="110" stroke="var(--svg-muted)" stroke-dasharray="4,3"/>
+              <line x1="60" y1="150" x2="130" y2="150" stroke="var(--svg-muted)" stroke-dasharray="4,3"/>
+              <line x1="130" y1="70" x2="130" y2="195" stroke="var(--svg-muted)" stroke-dasharray="4,3"/>
+              <line x1="200" y1="110" x2="200" y2="195" stroke="var(--svg-muted)" stroke-dasharray="4,3"/>
+              <!-- Curves -->
+              <line x1="60" y1="30" x2="300" y2="167" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              <text x="306" y="170" fill="var(--svg-curve-d)" font-size="12" font-weight="700">D</text>
+              <line x1="60" y1="190" x2="300" y2="53" stroke="var(--svg-curve-s)" stroke-width="2.5"/>
+              <text x="306" y="56" fill="var(--svg-curve-s)" font-size="12" font-weight="700">S</text>
+              <!-- Price labels -->
+              <text x="52" y="74" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">P3</text>
+              <text x="52" y="114" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">P2</text>
+              <text x="52" y="154" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">P1</text>
+              <!-- Region labels -->
+              <text x="82" y="58" fill="var(--svg-text)" font-size="12" font-weight="700">A</text>
+              <text x="92" y="95" fill="var(--svg-text)" font-size="12" font-weight="700">B</text>
+              <text x="150" y="102" fill="var(--svg-text)" font-size="12" font-weight="700">C</text>
+              <text x="92" y="135" fill="var(--svg-text)" font-size="12" font-weight="700">E</text>
+              <text x="150" y="128" fill="var(--svg-text)" font-size="12" font-weight="700">F</text>
+              <text x="82" y="172" fill="var(--svg-text)" font-size="12" font-weight="700">G</text>
+            </svg>`);
+
+        case 'ch4_fig1':
+          return wrap('Figure 1: Demand for Tickets', `
+            <svg viewBox="0 0 320 200" width="300">
+              <rect width="320" height="200" fill="var(--svg-bg)" rx="8"/>
+              <line x1="55" y1="20" x2="55" y2="165" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="55" y1="165" x2="290" y2="165" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="15" y="30" fill="var(--svg-text)" font-size="12" font-weight="700">Price</text>
+              <text x="175" y="190" fill="var(--svg-text)" font-size="12" font-weight="700" text-anchor="middle">Number of tickets</text>
+              <line x1="165" y1="30" x2="165" y2="165" stroke="var(--svg-curve-d)" stroke-width="3"/>
+              <text x="175" y="42" fill="var(--svg-curve-d)" font-size="13" font-weight="700">D</text>
+            </svg>`);
+
+        case 'ch4_fig2':
+          return wrap('Figure 2: Demand for Hamburgers', `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="55" y1="20" x2="55" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="55" y1="180" x2="325" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="12" y="25" fill="var(--svg-text)" font-size="11" font-weight="700">Price ($)</text>
+              <text x="190" y="210" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Number of hamburgers (Q)</text>
+              <!-- Line from (100,40) to (280,160) -->
+              <line x1="78" y1="25" x2="302" y2="175" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              ${[[100,40,'A',1,10],[145,70,'B',2,8],[190,100,'C',3,6],[235,130,'E',4,4],[280,160,'F',5,2]].map(([x,y,lbl,q,p])=>`
+                <line x1="55" y1="${y}" x2="${x}" y2="${y}" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+                <line x1="${x}" y1="${y}" x2="${x}" y2="180" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+                <circle cx="${x}" cy="${y}" r="4" fill="var(--svg-accent)"/>
+                <text x="${x+8}" y="${y-5}" fill="var(--svg-text)" font-size="11" font-weight="700">${lbl}</text>
+                <text x="48" y="${y+4}" fill="var(--svg-text)" font-size="10" text-anchor="end">${p}</text>
+                <text x="${x}" y="194" fill="var(--svg-text)" font-size="10" text-anchor="middle">${q}</text>
+              `).join('')}
+            </svg>`);
+
+        case 'ch4_fig3':
+          return wrap('Figure 3: Demand for Gardenburgers', `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="55" y1="20" x2="55" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="55" y1="180" x2="325" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="12" y="25" fill="var(--svg-text)" font-size="11" font-weight="700">Price ($)</text>
+              <text x="190" y="210" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Number of gardenburgers (Q)</text>
+              <line x1="80" y1="28" x2="300" y2="165" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              ${[[100,40,'A',1,10],[145,68,'B',2,9],[190,96,'C',3,8],[235,124,'E',4,7],[280,152,'F',5,6]].map(([x,y,lbl,q,p])=>`
+                <line x1="55" y1="${y}" x2="${x}" y2="${y}" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+                <line x1="${x}" y1="${y}" x2="${x}" y2="180" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+                <circle cx="${x}" cy="${y}" r="4" fill="var(--svg-accent)"/>
+                <text x="${x+8}" y="${y-5}" fill="var(--svg-text)" font-size="11" font-weight="700">${lbl}</text>
+                <text x="48" y="${y+4}" fill="var(--svg-text)" font-size="10" text-anchor="end">${p}</text>
+                <text x="${x}" y="194" fill="var(--svg-text)" font-size="10" text-anchor="middle">${q}</text>
+              `).join('')}
+            </svg>`);
+
+        case 'ch4_fig4':
+          return wrap('Figure 4: Demand for Milkshakes', `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="55" y1="20" x2="55" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="55" y1="180" x2="325" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="15" y="25" fill="var(--svg-text)" font-size="11" font-weight="700">Price ($)</text>
+              <text x="190" y="210" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Number of milkshakes (Q)</text>
+              <line x1="80" y1="25" x2="300" y2="175" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              ${[[105,42,'A','P1'],[145,69,'B','P2'],[190,100,'C',''],[235,131,'E','P3'],[275,158,'F','P4']].map(([x,y,lbl,p])=>`
+                ${p ? `<line x1="55" y1="${y}" x2="${x}" y2="${y}" stroke="var(--svg-grid)" stroke-dasharray="3,3"/><text x="48" y="${y+4}" fill="var(--svg-text)" font-size="10" font-weight="700" text-anchor="end">${p}</text>` : ''}
+                <circle cx="${x}" cy="${y}" r="4" fill="var(--svg-accent)"/>
+                <text x="${x+8}" y="${y-5}" fill="var(--svg-text)" font-size="11" font-weight="700">${lbl}</text>
+              `).join('')}
+            </svg>`);
+
+        case 'ch4_fig5':
+          return wrap('Figure 5: Demand Shift for Good Y', `
+            <svg viewBox="0 0 330 200" width="310">
+              <rect width="330" height="200" fill="var(--svg-bg)" rx="8"/>
+              <line x1="55" y1="20" x2="55" y2="165" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="55" y1="165" x2="300" y2="165" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="10" y="28" fill="var(--svg-text)" font-size="11" font-weight="700">Price ($)</text>
+              <text x="180" y="190" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Units of good Y</text>
+              <line x1="90" y1="40" x2="180" y2="145" stroke="var(--svg-muted)" stroke-width="2.5"/>
+              <text x="185" y="150" fill="var(--svg-muted)" font-size="12" font-weight="700">D₁</text>
+              <line x1="160" y1="40" x2="250" y2="145" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              <text x="255" y="150" fill="var(--svg-curve-d)" font-size="12" font-weight="700">D₂</text>
+              <line x1="145" y1="90" x2="195" y2="90" stroke="var(--svg-accent)" stroke-width="2"/>
+              <polygon points="195,85 205,90 195,95" fill="var(--svg-accent)"/>
+            </svg>`);
+
+        case 'ch4_fig6':
+          return wrap('Figure 6: Market for Pizzas', `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="55" y1="20" x2="55" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="55" y1="180" x2="325" y2="180" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="20" y="28" fill="var(--svg-text)" font-size="12" font-weight="700">P</text>
+              <text x="200" y="210" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Pizzas (thousands) Q</text>
+              <!-- Demand D -->
+              <line x1="100" y1="30" x2="290" y2="165" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              <text x="295" y="168" fill="var(--svg-curve-d)" font-size="12" font-weight="700">D</text>
+              <!-- Supply S1 -->
+              <line x1="150" y1="168" x2="295" y2="45" stroke="var(--svg-curve-s)" stroke-width="2.5"/>
+              <text x="298" y="48" fill="var(--svg-curve-s)" font-size="12" font-weight="700">S₁</text>
+              <!-- Supply S2 -->
+              <line x1="95" y1="168" x2="240" y2="45" stroke="var(--svg-accent)" stroke-width="2.5"/>
+              <text x="242" y="44" fill="var(--svg-accent)" font-size="12" font-weight="700">S₂</text>
+              <!-- Points: A(228,121) P=7 Q=12; New Eq(195,97) P=10 Q=10; P=7 on S2 -> (150,121) Q=7 -->
+              <line x1="55" y1="97" x2="195" y2="97" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+              <line x1="195" y1="97" x2="195" y2="180" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+              <line x1="55" y1="121" x2="228" y2="121" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+              <line x1="228" y1="121" x2="228" y2="180" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+              <line x1="150" y1="121" x2="150" y2="180" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+              <circle cx="228" cy="121" r="4" fill="var(--svg-text)"/>
+              <text x="236" y="118" fill="var(--svg-text)" font-size="11" font-weight="700">A</text>
+              <circle cx="195" cy="97" r="4" fill="var(--svg-accent)"/>
+              <text x="48" y="101" fill="var(--svg-text)" font-size="11" text-anchor="end">10</text>
+              <text x="48" y="125" fill="var(--svg-text)" font-size="11" text-anchor="end">7</text>
+              <text x="150" y="194" fill="var(--svg-text)" font-size="10" text-anchor="middle">7</text>
+              <text x="195" y="194" fill="var(--svg-text)" font-size="10" text-anchor="middle">10</text>
+              <text x="228" y="194" fill="var(--svg-text)" font-size="10" text-anchor="middle">12</text>
+            </svg>`);
+
+        case 'ch5_fig1':
+          return wrap("Figure 1: Tom's Monthly Budget Constraint", `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="65" y1="25" x2="65" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="65" y1="175" x2="310" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="12" y="20" fill="var(--svg-text)" font-size="11" font-weight="700">Hot dogs/mo</text>
+              <text x="190" y="208" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Hamburgers/month</text>
+              <line x1="65" y1="45" x2="245" y2="175" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              <circle cx="65" cy="45" r="4" fill="var(--svg-curve-d)"/>
+              <text x="50" y="49" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">40</text>
+              <text x="74" y="45" fill="var(--svg-text)" font-size="12" font-weight="700">A</text>
+              <circle cx="155" cy="110" r="4" fill="var(--svg-curve-d)"/>
+              <text x="163" y="106" fill="var(--svg-text)" font-size="12" font-weight="700">B</text>
+              <circle cx="245" cy="175" r="4" fill="var(--svg-curve-d)"/>
+              <text x="245" y="192" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">20</text>
+              <text x="255" y="168" fill="var(--svg-text)" font-size="12" font-weight="700">C</text>
+              <circle cx="115" cy="145" r="4" fill="var(--svg-curve-s)"/>
+              <text x="123" y="148" fill="var(--svg-text)" font-size="12" font-weight="700">E</text>
+              <circle cx="220" cy="80" r="4" fill="var(--svg-accent)"/>
+              <text x="228" y="83" fill="var(--svg-text)" font-size="12" font-weight="700">D</text>
+              <text x="55" y="188" fill="var(--svg-text)" font-size="11" text-anchor="end">0</text>
+            </svg>`);
+
+        case 'ch5_fig2':
+          return wrap("Figure 2: Mr. Lingle's Monthly Budget Constraint", `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="65" y1="25" x2="65" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="65" y1="175" x2="310" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="12" y="20" fill="var(--svg-text)" font-size="11" font-weight="700">Beers/mo</text>
+              <text x="190" y="208" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Gardenburgers/month</text>
+              <line x1="65" y1="45" x2="245" y2="175" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              <circle cx="65" cy="45" r="4" fill="var(--svg-curve-d)"/>
+              <text x="50" y="49" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">40</text>
+              <text x="74" y="45" fill="var(--svg-text)" font-size="12" font-weight="700">A</text>
+              <circle cx="155" cy="110" r="4" fill="var(--svg-curve-d)"/>
+              <text x="163" y="106" fill="var(--svg-text)" font-size="12" font-weight="700">B</text>
+              <circle cx="245" cy="175" r="4" fill="var(--svg-curve-d)"/>
+              <text x="245" y="192" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">40</text>
+              <text x="255" y="168" fill="var(--svg-text)" font-size="12" font-weight="700">C</text>
+              <circle cx="115" cy="145" r="4" fill="var(--svg-curve-s)"/>
+              <text x="123" y="148" fill="var(--svg-text)" font-size="12" font-weight="700">E</text>
+              <circle cx="220" cy="80" r="4" fill="var(--svg-accent)"/>
+              <text x="228" y="83" fill="var(--svg-text)" font-size="12" font-weight="700">D</text>
+              <text x="55" y="188" fill="var(--svg-text)" font-size="11" text-anchor="end">0</text>
+            </svg>`);
+
+        case 'ch5_fig3':
+        case 'ch5_fig4': {
+          const isMolly = figId === 'ch5_fig3';
+          return wrap(isMolly ? "Figure 3: Molly's Budget Constraint" : "Figure 4: Bill's Budget Constraint", `
+            <svg viewBox="0 0 360 215" width="340">
+              <rect width="360" height="215" fill="var(--svg-bg)" rx="8"/>
+              <line x1="65" y1="25" x2="65" y2="170" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="65" y1="170" x2="315" y2="170" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="10" y="20" fill="var(--svg-text)" font-size="11" font-weight="700">${isMolly ? 'CDs/mo' : 'Bell peppers/mo'}</text>
+              <text x="190" y="203" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">${isMolly ? 'Cassette tapes/month' : 'Black beans/month'}</text>
+              <line x1="65" y1="45" x2="145" y2="170" stroke="var(--svg-muted)" stroke-width="2"/>
+              <line x1="65" y1="45" x2="215" y2="170" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              <line x1="65" y1="45" x2="290" y2="170" stroke="var(--svg-curve-s)" stroke-width="2"/>
+              <text x="52" y="49" fill="var(--svg-text)" font-size="12" font-weight="700" text-anchor="end">A</text>
+              <text x="145" y="186" fill="var(--svg-text)" font-size="12" font-weight="700" text-anchor="middle">B</text>
+              <text x="215" y="186" fill="var(--svg-text)" font-size="12" font-weight="700" text-anchor="middle">C</text>
+              <text x="290" y="186" fill="var(--svg-text)" font-size="12" font-weight="700" text-anchor="middle">D</text>
+              <text x="55" y="184" fill="var(--svg-text)" font-size="11" text-anchor="end">0</text>
+            </svg>`);
+        }
+
+        case 'ch5_fig5':
+        case 'ch5_fig6': {
+          const isMolly = figId === 'ch5_fig5';
+          return wrap(isMolly ? "Figure 5: Molly's Budget Shifts" : "Figure 6: Bill's Budget Shifts", `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="65" y1="20" x2="65" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="65" y1="175" x2="315" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="10" y="18" fill="var(--svg-text)" font-size="11" font-weight="700">${isMolly ? 'CDs/mo' : 'Bell peppers/mo'}</text>
+              <text x="190" y="208" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">${isMolly ? 'Cassette tapes/month' : 'Black beans/month'}</text>
+              <!-- AD, BD, CD -->
+              <line x1="65" y1="135" x2="225" y2="175" stroke="var(--svg-muted)" stroke-width="1.8"/>
+              <line x1="65" y1="100" x2="225" y2="175" stroke="var(--svg-curve-d)" stroke-width="2.2"/>
+              <line x1="65" y1="68" x2="225" y2="175" stroke="var(--svg-curve-s)" stroke-width="2.2"/>
+              <!-- EF parallel to CD -->
+              <line x1="65" y1="35" x2="285" y2="175" stroke="var(--svg-accent)" stroke-width="2.2"/>
+              <text x="53" y="139" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">A</text>
+              <text x="53" y="104" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">B</text>
+              <text x="53" y="72" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">C</text>
+              <text x="53" y="39" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="end">E</text>
+              <text x="225" y="191" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">D</text>
+              <text x="285" y="191" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">F</text>
+              <text x="55" y="188" fill="var(--svg-text)" font-size="11" text-anchor="end">0</text>
+            </svg>`);
+        }
+
+        case 'ch5_fig7':
+        case 'ch5_fig8': {
+          const isMovies = figId === 'ch5_fig7';
+          const vals = isMovies ? [15, 25, 28, 28] : [10, 18, 22, 22];
+          const maxV = isMovies ? 30 : 25;
+          const pts = [[0,0],[1,vals[0]],[2,vals[1]],[3,vals[2]],[4,vals[3]]].map(([x,y]) => [65 + x*55, 175 - (y/maxV)*135]);
+          const pathD = `M ${pts[0][0]},${pts[0][1]} L ${pts[1][0]},${pts[1][1]} L ${pts[2][0]},${pts[2][1]} L ${pts[3][0]},${pts[3][1]} L ${pts[4][0]},${pts[4][1]}`;
+          return wrap(isMovies ? 'Figure 7: Total Utility (Movies)' : 'Figure 8: Total Utility (Video Games)', `
+            <svg viewBox="0 0 340 215" width="320">
+              <rect width="340" height="215" fill="var(--svg-bg)" rx="8"/>
+              <line x1="65" y1="25" x2="65" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="65" y1="175" x2="310" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="12" y="22" fill="var(--svg-text)" font-size="11" font-weight="700">Total utility</text>
+              <text x="190" y="205" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">${isMovies ? 'Movies rented/month' : 'Video games rented/month'}</text>
+              <path d="${pathD}" fill="none" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              ${pts.slice(1).map(([x,y], i) => `
+                <line x1="65" y1="${y}" x2="${x}" y2="${y}" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+                <line x1="${x}" y1="${y}" x2="${x}" y2="175" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+                <circle cx="${x}" cy="${y}" r="4" fill="var(--svg-accent)"/>
+                ${i < 3 ? `<text x="56" y="${y+4}" fill="var(--svg-text)" font-size="10" text-anchor="end">${vals[i]}</text>` : ''}
+                <text x="${x}" y="190" fill="var(--svg-text)" font-size="10" text-anchor="middle">${i+1}</text>
+              `).join('')}
+              <text x="58" y="188" fill="var(--svg-text)" font-size="10" text-anchor="end">0</text>
+            </svg>`);
+        }
+
+        case 'ch5_table1':
+          return `
+            <div class="my-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-700 en-text">
+              <div class="text-[11px] font-bold text-slate-500 dark:text-slate-400 mb-2 text-center">Table 1: Utility Schedule</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                <table class="w-full border-collapse bg-white dark:bg-slate-800 rounded-lg overflow-hidden border border-slate-200 dark:border-slate-700">
+                  <thead>
+                    <tr class="bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200">
+                      <th class="p-1.5 border border-slate-200 dark:border-slate-600">Hamburgers/Day</th>
+                      <th class="p-1.5 border border-slate-200 dark:border-slate-600">Total Utility</th>
+                      <th class="p-1.5 border border-slate-200 dark:border-slate-600">Marginal Utility</th>
+                    </tr>
+                  </thead>
+                  <tbody class="text-center">
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">1</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">30</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td></tr>
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">2</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">52</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td></tr>
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">3</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">67</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td></tr>
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">4</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">76</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td></tr>
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">5</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">4</td></tr>
+                  </tbody>
+                </table>
+                <table class="w-full border-collapse bg-white dark:bg-slate-800 rounded-lg overflow-hidden border border-slate-200 dark:border-slate-700">
+                  <thead>
+                    <tr class="bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200">
+                      <th class="p-1.5 border border-slate-200 dark:border-slate-600">Sodas/Day</th>
+                      <th class="p-1.5 border border-slate-200 dark:border-slate-600">Total Utility</th>
+                      <th class="p-1.5 border border-slate-200 dark:border-slate-600">Marginal Utility</th>
+                    </tr>
+                  </thead>
+                  <tbody class="text-center">
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">1</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">20</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td></tr>
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">2</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">35</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td></tr>
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">3</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">47</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td></tr>
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">4</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">57</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td></tr>
+                    <tr><td class="p-1.5 border border-slate-200 dark:border-slate-700">5</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">—</td><td class="p-1.5 border border-slate-200 dark:border-slate-700">7</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>`;
+
+        case 'ch5_fig9':
+          return wrap("Figure 9: Kyle's Demand Curve", `
+            <svg viewBox="0 0 340 210" width="320">
+              <rect width="340" height="210" fill="var(--svg-bg)" rx="8"/>
+              <line x1="55" y1="20" x2="55" y2="170" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="55" y1="170" x2="305" y2="170" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="12" y="25" fill="var(--svg-text)" font-size="11" font-weight="700">Price ($)</text>
+              <text x="180" y="200" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Turkey sandwiches/week</text>
+              <line x1="100" y1="35" x2="275" y2="152" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              ${[[130,55,5,8],[185,92,7,6],[240,129,9,4]].map(([x,y,q,p])=>`
+                <line x1="55" y1="${y}" x2="${x}" y2="${y}" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+                <line x1="${x}" y1="${y}" x2="${x}" y2="170" stroke="var(--svg-grid)" stroke-dasharray="3,3"/>
+                <circle cx="${x}" cy="${y}" r="4" fill="var(--svg-accent)"/>
+                <text x="46" y="${y+4}" fill="var(--svg-text)" font-size="11" text-anchor="end">${p}</text>
+                <text x="${x}" y="185" fill="var(--svg-text)" font-size="11" text-anchor="middle">${q}</text>
+              `).join('')}
+            </svg>`);
+
+        case 'ch5_fig10':
+          return wrap("Figure 10: Arthur's Indifference Curves", `
+            <svg viewBox="0 0 330 205" width="310">
+              <rect width="330" height="205" fill="var(--svg-bg)" rx="8"/>
+              <line x1="55" y1="20" x2="55" y2="165" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="55" y1="165" x2="295" y2="165" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="10" y="22" fill="var(--svg-text)" font-size="11" font-weight="700">Hamburgers</text>
+              <text x="180" y="192" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Pizzas</text>
+              <path d="M 95,45 Q 115,135 230,145" fill="none" stroke="var(--svg-muted)" stroke-width="2.5"/>
+              <text x="236" y="149" fill="var(--svg-muted)" font-size="12" font-weight="700">1</text>
+              <path d="M 135,30 Q 155,110 270,118" fill="none" stroke="var(--svg-curve-d)" stroke-width="2.5"/>
+              <text x="276" y="122" fill="var(--svg-curve-d)" font-size="12" font-weight="700">2</text>
+            </svg>`);
+
+        case 'ch5_fig11':
+          return wrap("Figure 11: Ellen's Indifference Curve Panels", `
+            <svg viewBox="0 0 360 230" width="350">
+              <rect width="360" height="230" fill="var(--svg-bg)" rx="8"/>
+              <!-- Panel A: Straight line -->
+              <g transform="translate(15,10)">
+                <text x="75" y="12" fill="var(--svg-text)" font-size="10" font-weight="700" text-anchor="middle">Panel A</text>
+                <line x1="25" y1="20" x2="25" y2="90" stroke="var(--svg-axis)" stroke-width="1.5"/>
+                <line x1="25" y1="90" x2="140" y2="90" stroke="var(--svg-axis)" stroke-width="1.5"/>
+                <line x1="35" y1="30" x2="125" y2="85" stroke="var(--svg-curve-d)" stroke-width="2.2"/>
+                <text x="82" y="102" fill="var(--svg-muted)" font-size="9" text-anchor="middle">Pizzas</text>
+              </g>
+              <!-- Panel B: Convex -->
+              <g transform="translate(190,10)">
+                <text x="75" y="12" fill="var(--svg-text)" font-size="10" font-weight="700" text-anchor="middle">Panel B</text>
+                <line x1="25" y1="20" x2="25" y2="90" stroke="var(--svg-axis)" stroke-width="1.5"/>
+                <line x1="25" y1="90" x2="140" y2="90" stroke="var(--svg-axis)" stroke-width="1.5"/>
+                <path d="M 38,26 Q 48,80 130,82" fill="none" stroke="var(--svg-curve-d)" stroke-width="2.2"/>
+                <text x="82" y="102" fill="var(--svg-muted)" font-size="9" text-anchor="middle">Pizzas</text>
+              </g>
+              <!-- Panel C: L-shaped -->
+              <g transform="translate(15,120)">
+                <text x="75" y="12" fill="var(--svg-text)" font-size="10" font-weight="700" text-anchor="middle">Panel C</text>
+                <line x1="25" y1="20" x2="25" y2="90" stroke="var(--svg-axis)" stroke-width="1.5"/>
+                <line x1="25" y1="90" x2="140" y2="90" stroke="var(--svg-axis)" stroke-width="1.5"/>
+                <polyline points="55,28 55,72 130,72" fill="none" stroke="var(--svg-curve-d)" stroke-width="2.2"/>
+                <text x="82" y="102" fill="var(--svg-muted)" font-size="9" text-anchor="middle">Pizzas</text>
+              </g>
+              <!-- Panel D: Concave -->
+              <g transform="translate(190,120)">
+                <text x="75" y="12" fill="var(--svg-text)" font-size="10" font-weight="700" text-anchor="middle">Panel D</text>
+                <line x1="25" y1="20" x2="25" y2="90" stroke="var(--svg-axis)" stroke-width="1.5"/>
+                <line x1="25" y1="90" x2="140" y2="90" stroke="var(--svg-axis)" stroke-width="1.5"/>
+                <path d="M 35,32 Q 115,35 125,85" fill="none" stroke="var(--svg-curve-d)" stroke-width="2.2"/>
+                <text x="82" y="102" fill="var(--svg-muted)" font-size="9" text-anchor="middle">Pizzas</text>
+              </g>
+            </svg>`);
+
+        case 'ch5_fig12':
+          return wrap("Figure 12: Jason's Preferences & Budget Constraint", `
+            <svg viewBox="0 0 360 220" width="340">
+              <rect width="360" height="220" fill="var(--svg-bg)" rx="8"/>
+              <line x1="65" y1="25" x2="65" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <line x1="65" y1="175" x2="315" y2="175" stroke="var(--svg-axis)" stroke-width="2"/>
+              <text x="8" y="20" fill="var(--svg-text)" font-size="10" font-weight="700">Ice cream sandwiches</text>
+              <text x="190" y="208" fill="var(--svg-text)" font-size="11" font-weight="700" text-anchor="middle">Ice cream cones</text>
+              <!-- Budget line 100 to 150 -->
+              <line x1="65" y1="45" x2="265" y2="175" stroke="var(--svg-axis)" stroke-width="2.2"/>
+              <text x="56" y="49" fill="var(--svg-text)" font-size="10" font-weight="700" text-anchor="end">100</text>
+              <text x="265" y="191" fill="var(--svg-text)" font-size="10" font-weight="700" text-anchor="middle">150</text>
+              <!-- Tangent indifference curve at A(165, 110) -->
+              <path d="M 110,40 Q 130,110 250,145" fill="none" stroke="var(--svg-curve-d)" stroke-width="2.2"/>
+              <!-- Higher curve through E -->
+              <path d="M 155,30 Q 175,85 285,110" fill="none" stroke="var(--svg-curve-s)" stroke-width="1.8" stroke-dasharray="4,3"/>
+              <!-- Points -->
+              <circle cx="165" cy="110" r="4.5" fill="var(--svg-accent)"/>
+              <text x="174" y="106" fill="var(--svg-text)" font-size="12" font-weight="700">A</text>
+              <circle cx="115" cy="77" r="3.5" fill="var(--svg-text)"/>
+              <text x="103" y="83" fill="var(--svg-text)" font-size="11" font-weight="700">B</text>
+              <circle cx="220" cy="146" r="3.5" fill="var(--svg-text)"/>
+              <text x="214" y="162" fill="var(--svg-text)" font-size="11" font-weight="700">C</text>
+              <circle cx="120" cy="145" r="3.5" fill="var(--svg-muted)"/>
+              <text x="128" y="149" fill="var(--svg-text)" font-size="11" font-weight="700">D</text>
+              <circle cx="225" cy="88" r="3.5" fill="var(--svg-curve-s)"/>
+              <text x="233" y="88" fill="var(--svg-text)" font-size="11" font-weight="700">E</text>
+              <text x="55" y="188" fill="var(--svg-text)" font-size="10" text-anchor="end">0</text>
+            </svg>`);
+
+        default:
+          return '';
+      }
+    }
+
+    // =========================================================================
+    // 2. COMPLETE QUESTION BANK DATA (ALL 236 QUESTIONS)
+    // Format: { id, ch, num, type: 'tf'|'mcq', q, ar, opts, ans, fig?, exp? }
+    // =========================================================================
+    const TF_OPTS = ['TRUE', 'FALSE'];
+    const QUESTIONS = [
+      // ==================== CHAPTER 3: TRUE/FALSE (15) ====================
+      { id:'c3_tf_1', ch:3, num:1, type:'tf', q:'Goods are allocated in a market system by nonprice rationing.', ar:'يتم تخصيص السلع في نظام السوق عن طريق التقنين غير السعري.', opts:TF_OPTS, ans:1 },
+      { id:'c3_tf_2', ch:3, num:2, type:'tf', q:'In the short run, nonprice rationing will happen whenever there is excess demand in a market.', ar:'على المدى القصير، سيحدث التقنين غير السعري عندما يكون هناك طلب زائد في السوق.', opts:TF_OPTS, ans:0 },
+      { id:'c3_tf_3', ch:3, num:3, type:'tf', q:'When supply is fixed, price is demand determined.', ar:'عندما يكون العرض ثابتاً، يتم تحديد السعر حسب الطلب.', opts:TF_OPTS, ans:0 },
+      { id:'c3_tf_4', ch:3, num:4, type:'tf', q:'With nonprice rationing those who are both able and willing to pay for a product necessarily get the product.', ar:'مع التقنين غير السعري فإن القادرين والمستعدين للدفع مقابل منتج ما يحصلون بالضرورة على المنتج.', opts:TF_OPTS, ans:1 },
+      { id:'c3_tf_5', ch:3, num:5, type:'tf', q:'Establishing a list of favored customers is an alternative rationing mechanism to price rationing.', ar:'يعد إنشاء قائمة العملاء المفضلين آلية تقنين بديلة للتقنين السعري.', opts:TF_OPTS, ans:0 },
+      { id:'c3_tf_6', ch:3, num:6, type:'tf', q:'A surplus exists when there is excess demand in a market.', ar:'يوجد فائض عندما يكون هناك طلب زائد في السوق.', opts:TF_OPTS, ans:1 },
+      { id:'c3_tf_7', ch:3, num:7, type:'tf', q:'In a "black market", goods are traded at the same prices as they would be in a normal market.', ar:'في "السوق السوداء"، يتم تداول السلع بنفس الأسعار كما في السوق العادية.', opts:TF_OPTS, ans:1 },
+      { id:'c3_tf_8', ch:3, num:8, type:'tf', q:'Queuing is a system of nonprice rationing.', ar:'الطابور (الانتظار في الصف) هو نظام للتقنين غير السعري.', opts:TF_OPTS, ans:0 },
+      { id:'c3_tf_9', ch:3, num:9, type:'tf', q:'Ration coupons are tickets or coupons that give someone a right to purchase a certain amount of a product during a specific period of time.', ar:'الكوبونات التموينية هي تذاكر أو قسائم تمنح شخصاً حق شراء كمية معينة من منتج خلال فترة زمنية محددة.', opts:TF_OPTS, ans:0 },
+      { id:'c3_tf_10', ch:3, num:10, type:'tf', q:'Producer surplus is the difference between the most a person is willing to pay and market price.', ar:'فائض المنتج هو الفرق بين أقصى ما يرغب الشخص في دفعه وسعر السوق.', opts:TF_OPTS, ans:1 },
+      { id:'c3_tf_11', ch:3, num:11, type:'tf', q:'Producer surplus describes a situation in which there is excess quantity demanded.', ar:'يصف فائض المنتج الموقف الذي توجد فيه كمية زائدة مطلوبة.', opts:TF_OPTS, ans:1 },
+      { id:'c3_tf_12', ch:3, num:12, type:'tf', q:'If someone is willing to pay $800 to go to the World Cup but can buy a ticket for $500, they will get $300 in consumer surplus.', ar:'إذا كان شخص مستعداً لدفع 800 دولار للذهاب لكأس العالم واشترى التذكرة بـ 500 دولار، فسيحصل على 300 دولار فائض مستهلك.', opts:TF_OPTS, ans:0 },
+      { id:'c3_tf_13', ch:3, num:13, type:'tf', q:'A firm that sells a motorcycle for $15,000 also gets producer surplus of $15,000.', ar:'الشركة التي تبيع دراجة نارية مقابل 15,000 دولار تحصل أيضاً على فائض منتج قدره 15,000 دولار.', opts:TF_OPTS, ans:1 },
+      { id:'c3_tf_14', ch:3, num:14, type:'tf', q:'The total of consumer plus producer surplus is at a minimum at the market equilibrium.', ar:'إجمالي فائض المستهلك زائد فائض المنتج يكون عند الحد الأدنى عند توازن السوق.', opts:TF_OPTS, ans:1 },
+      { id:'c3_tf_15', ch:3, num:15, type:'tf', q:'The total of producer and consumer surplus is maximized when there is overproduction.', ar:'يتم تعظيم إجمالي فائض المنتج والمستهلك عند وجود فائض في الإنتاج.', opts:TF_OPTS, ans:1 },
+
+      // ==================== CHAPTER 3: MULTIPLE CHOICE (40) ====================
+      { id:'c3_mcq_1', ch:3, num:1, type:'mcq', q:'In the short run, it is necessary to _____ a good whenever excess demand exists.', ar:'على المدى القصير، من الضروري _____ سلعة كلما وجد طلب زائد.', opts:['nonprice ration','price allocate','discontinue distribution of','increase production of'], ans:0 },
+      { id:'c3_mcq_2', ch:3, num:2, type:'mcq', q:'Issuing coupons, waiting in line and catering to favored customers are all methods of', ar:'إصدار الكوبونات والانتظار في الطابور وخدمة العملاء المفضلين كلها طرق لـ', opts:['unbiased favoritism.','exploiting wealth.','income distribution.','nonprice rationing.'], ans:3 },
+      { id:'c3_mcq_3', ch:3, num:3, type:'mcq', q:'The _____ automatically distributes scarce goods.', ar:'يقوم _____ بتوزيع السلع النادرة تلقائياً.', opts:['price system','barter system','laissez faire economy','command economy'], ans:0 },
+      { id:'c3_mcq_4', ch:3, num:4, type:'mcq', q:'Attempts to bypass price rationing in the market', ar:'محاولات تجاوز التقنين السعري في السوق', opts:['are costly.','are easily administered.','are efficient.','are an effective tool for aiding low-income households.'], ans:0 },
+      { id:'c3_mcq_5', ch:3, num:5, type:'mcq', q:'During periods of _____, favored customers receive special treatment from dealers.', ar:'خلال فترات _____، يتلقى العملاء المفضلون معاملة خاصة من التجار.', opts:['excess supply','excess demand','price above equilibrium','equilibrium'], ans:1 },
+      { id:'c3_mcq_6', ch:3, num:6, type:'mcq', q:'A situation where illegal trading at market prices takes place is known in economics as a', ar:'الوضع الذي يحدث فيه اتجار غير قانوني بأسعار السوق يُعرف في الاقتصاد بـ', opts:["smuggler's market.",'pirate market.','black market.','command market.'], ans:2 },
+      { id:'c3_mcq_7', ch:3, num:7, type:'mcq', q:'When supply is _____ or the product is _____, then price is demand determined.', ar:'عندما يكون العرض _____ أو المنتج _____، فإن السعر يُحدد بواسطة الطلب.', opts:['fixed; unique','variable; standardized','fixed; standardized','variable; unique'], ans:0 },
+      { id:'c3_mcq_8', ch:3, num:8, type:'mcq', q:'A government-imposed maximum price will have no economic impact if', ar:'لن يكون للحد الأقصى للسعر المفروض حكومياً أي تأثير اقتصادي إذا', opts:['it is below the equilibrium price.','it is at or below the equilibrium price.','it is above the equilibrium price.','there is a fixed supply of the good.'], ans:2 },
+      { id:'c3_mcq_9', ch:3, num:9, type:'mcq', q:'An example of a _____ would be the government setting the price of coffee below the equilibrium price.', ar:'مثال على _____ هو تحديد الحكومة لسعر القهوة أقل من سعر التوازن.', opts:['non-income tax','rational expenditure','black market','price ceiling'], ans:3 },
+      { id:'c3_mcq_10', ch:3, num:10, type:'mcq', q:'In the short run, whenever excess demand exists, it is necessary to', ar:'على المدى القصير، كلما وجد طلب زائد فمن الضروري', opts:['ration the good.','put the good on sale.','increase the supply of the good.','impose a price ceiling on the good.'], ans:0 },
+      { id:'c3_mcq_11', ch:3, num:11, type:'mcq', q:'The rationing mechanism in market economies is the adjustment of', ar:'آلية التقنين في اقتصادات السوق هي تعديل', opts:['supply.','demand.','quantity.','price.'], ans:3 },
+      { id:'c3_mcq_12', ch:3, num:12, type:'mcq', q:'An effective price ceiling must be set', ar:'يجب تحديد سقف السعر الفعال', opts:['above the equilibrium price.','below the equilibrium price.','at the equilibrium price.','either at or above the equilibrium price.'], ans:1 },
+      { id:'c3_mcq_13', ch:3, num:13, type:'mcq', q:'An effective price floor must be set', ar:'يجب تحديد أرضية السعر الفعالة', opts:['above the equilibrium price.','below the equilibrium price.','at the equilibrium price.','either at or below the equilibrium price.'], ans:0 },
+      { id:'c3_mcq_14', ch:3, num:14, type:'mcq', q:'For a particular product, an effective price ceiling results in', ar:'بالنسبة لمنتج معين، ينتج عن سقف السعر الفعال', opts:['quantity demanded greater than quantity supplied.','quantity supplied greater than quantity demanded.','quantity demanded equal to quantity supplied.','demand equal to supply.'], ans:0 },
+      { id:'c3_mcq_15', ch:3, num:15, type:'mcq', q:'For a particular product, an effective price floor results in', ar:'بالنسبة لمنتج معين، ينتج عن أرضية السعر الفعالة', opts:['quantity demanded greater than quantity supplied.','quantity supplied greater than quantity demanded.','quantity demanded equal to quantity supplied.','demand equal to supply.'], ans:1 },
+      { id:'c3_mcq_16', ch:3, num:16, type:'mcq', fig:'ch3_fig1', q:'Refer to Figure 1. The government setting the price of pencils at $0.40 would be an example of an effective', ar:'راجع الشكل 1. تحديد الحكومة لسعر أقلام الرصاص عند 0.40 دولار يُعد مثالاً على _____ فعال.', opts:['price floor.','price ceiling.','market equilibrium.','price surplus.'], ans:1 },
+      { id:'c3_mcq_17', ch:3, num:17, type:'mcq', fig:'ch3_fig1', q:'Refer to Figure 1. The government setting the price of pencils at $0.50 would be an example of an effective', ar:'راجع الشكل 1. تحديد الحكومة لسعر أقلام الرصاص عند 0.50 دولار يُعد مثالاً على _____ فعال.', opts:['price floor.','price ceiling.','market equilibrium.','price shortage.'], ans:0 },
+      { id:'c3_mcq_18', ch:3, num:18, type:'mcq', fig:'ch3_fig1', q:'Refer to Figure 1. In the market for pencils, the quantity demanded will be greater than the quantity supplied if the government imposes an effective', ar:'راجع الشكل 1. في سوق أقلام الرصاص، ستكون الكمية المطلوبة أكبر من المعروضة إذا فرضت الحكومة _____ فعالاً.', opts:['price floor.','price ceiling.','market equilibrium price.','price surplus.'], ans:1 },
+      { id:'c3_mcq_19', ch:3, num:19, type:'mcq', fig:'ch3_fig1', q:'Refer to Figure 1. A non-price rationing system such as queuing must be used to ration the available supply of pencils if the government will not allow retailers to charge more than _____ for a pencil.', ar:'راجع الشكل 1. يجب استخدام تقنين غير سعري مثل الطابور إذا منعت الحكومة التجار من فرض سعر أعلى من _____ للقلم.', opts:['$0.40','$0.45','$0.50','$0.55'], ans:0 },
+      { id:'c3_mcq_20', ch:3, num:20, type:'mcq', fig:'ch3_fig1', q:'Refer to Figure 1. Retailers will have an excess supply of pencils if the government will not allow retailers to charge less than _____ for a pencil.', ar:'راجع الشكل 1. سيكون لدى التجار فائض عرض إذا منعت الحكومة البيع بأقل من _____ للقلم.', opts:['$0.50','$0.45','$0.40','the equilibrium price'], ans:0 },
+      { id:'c3_mcq_21', ch:3, num:21, type:'mcq', q:'A shortage will occur if a _____ is set _____ the equilibrium price.', ar:'سيحدث عجز (نقص) إذا تم تحديد _____ _____ سعر التوازن.', opts:['price floor; below','price floor; above','price ceiling; above','price ceiling; below'], ans:3 },
+      { id:'c3_mcq_22', ch:3, num:22, type:'mcq', q:'The market will be in equilibrium if _____ is set _____ the equilibrium price.', ar:'سيكون السوق في حالة توازن إذا تم تحديد _____ _____ سعر التوازن.', opts:['a price floor; below','a price ceiling; below','actual price; above','actual price; below'], ans:0 },
+      { id:'c3_mcq_23', ch:3, num:23, type:'mcq', q:'Quantity demanded will equal quantity supplied if a _____ is set _____ the equilibrium price.', ar:'الكمية المطلوبة ستساوي الكمية المعروضة إذا تم تحديد _____ _____ سعر التوازن.', opts:['price ceiling; above','price ceiling; below','price floor; above','price ceiling; at or below'], ans:0 },
+      { id:'c3_mcq_24', ch:3, num:24, type:'mcq', q:'A surplus will occur if a _____ is set _____ the equilibrium price.', ar:'سيحدث فائض إذا تم تحديد _____ _____ سعر التوازن.', opts:['price floor; below','price floor; above','price ceiling; above','price ceiling; below'], ans:1 },
+      { id:'c3_mcq_25', ch:3, num:25, type:'mcq', q:'The type of non-price rationing that most closely approaches the market outcome is', ar:'نوع التقنين غير السعري الأقرب لنتيجة السوق هو', opts:['favored customer rationing.','first-come, first-served basis or queuing.','coupon rationing with coupons that can be resold.','coupon rationing with coupons that cannot be resold.'], ans:2 },
+      { id:'c3_mcq_26', ch:3, num:26, type:'mcq', q:'The government imposes a price ceiling on heating oil that is below the market price. The rationing scheme that will minimize the misallocation of resources would be', ar:'تفرض الحكومة سقفاً سعرياً على زيت التدفئة أقل من سعر السوق. خطة التقنين التي تقلل سوء تخصيص الموارد هي', opts:['using rationing coupons that cannot be resold.','using rationing coupons that can be resold.','using rationing on a first-come, first-served basis.','using rationing only on weekdays.'], ans:1 },
+      { id:'c3_mcq_27', ch:3, num:27, type:'mcq', q:'The government imposes a price floor on wheat that is below the market price. You are asked to suggest a rationing scheme that will minimize the misallocation of resources. You suggest', ar:'تفرض الحكومة أرضية سعرية للقمح أقل من سعر السوق. ما خطة التقنين المقترحة لتقليل سوء تخصيص الموارد؟', opts:['using rationing coupons that cannot be resold.','using rationing coupons that can be resold.','using a queuing system to compensate for the excess demand.','that no rationing system will be necessary.'], ans:3 },
+      { id:'c3_mcq_28', ch:3, num:28, type:'mcq', q:'The difference between current market price and full costs of production for the firm is known as', ar:'الفرق بين سعر السوق الحالي وتكاليف الإنتاج الكاملة للشركة يُعرف بـ', opts:['consumer surplus.','producer surplus.','market surplus.','nonprice surplus.'], ans:1 },
+      { id:'c3_mcq_29', ch:3, num:29, type:'mcq', q:'The difference between the maximum a person is willing to pay and current market price is known as', ar:'الفرق بين الحد الأقصى الذي يرغب الشخص في دفعه وسعر السوق الحالي يُعرف بـ', opts:['consumer surplus.','producer surplus.','market surplus.','nonprice surplus.'], ans:0 },
+      { id:'c3_mcq_30', ch:3, num:30, type:'mcq', q:'If the most someone is willing to pay for an airline ticket to Las Vegas is $300 and the market price of the ticket is $200, then this buyer will get consumer surplus of', ar:'إذا كان أقصى ما يستعد شخص لدفعه لتذكرة طيران هو 300 دولار وسعر السوق 200 دولار، فإن فائض المستهلك هو', opts:['$100.','$200.','$300.','$500.'], ans:0, exp:'Consumer Surplus = $300 - $200 = $100' },
+      { id:'c3_mcq_31', ch:3, num:31, type:'mcq', q:'The market price of a bowling ball is $125 and the full cost of producing it is $35, then a bowling ball producing firm gets producer surplus of', ar:'سعر السوق لكرة البولينج 125 دولاراً وتكلفة إنتاجها الكاملة 35 دولاراً، فإن فائض المنتج هو', opts:['$35.','$90.','$125.','$160.'], ans:1, exp:'Producer Surplus = $125 - $35 = $90' },
+      { id:'c3_mcq_32', ch:3, num:32, type:'mcq', fig:'ch3_fig2', q:'In figure 2, the area of [A+B+C] represents', ar:'في الشكل 2، المنطقة [A+B+C] تمثل', opts:['producer surplus.','consumer surplus.','consumer surplus plus producer surplus.','consumer surplus minus producer surplus.'], ans:1 },
+      { id:'c3_mcq_33', ch:3, num:33, type:'mcq', fig:'ch3_fig2', q:'In figure 2, the area of [E+F+G] represents', ar:'في الشكل 2، المنطقة [E+F+G] تمثل', opts:['producer surplus.','consumer surplus.','consumer surplus plus producer surplus.','consumer surplus minus producer surplus.'], ans:0 },
+      { id:'c3_mcq_34', ch:3, num:34, type:'mcq', fig:'ch3_fig2', q:'In figure 2, consumer surplus is area [A+B+E] if price is', ar:'في الشكل 2، فائض المستهلك هو المنطقة [A+B+E] إذا كان السعر', opts:['P1.','P2.','P3.','above P3.'], ans:0 },
+      { id:'c3_mcq_35', ch:3, num:35, type:'mcq', fig:'ch3_fig2', q:'In figure 2, producer surplus is area G if price is', ar:'في الشكل 2، فائض المنتج هو المنطقة G إذا كان السعر', opts:['below P1.','P1.','P2.','P3.'], ans:1 },
+      { id:'c3_mcq_36', ch:3, num:36, type:'mcq', fig:'ch3_fig2', q:'In figure 2, the deadweight loss due to under production is area [C+F] if price is', ar:'في الشكل 2، الخسارة الميتة بسبب نقص الإنتاج هي المنطقة [C+F] إذا كان السعر', opts:['P1.','P2.','P3.','> P3.'], ans:0 },
+      { id:'c3_mcq_37', ch:3, num:37, type:'mcq', fig:'ch3_fig2', q:'In figure 2, producer surplus changes by the area [E+F] if price goes from equilibrium to', ar:'في الشكل 2، يتغير فائض المنتج بمقدار المنطقة [E+F] إذا انتقل السعر من التوازن إلى', opts:['P1.','P3.','< P1.','> P3.'], ans:0 },
+      { id:'c3_mcq_38', ch:3, num:38, type:'mcq', fig:'ch3_fig2', q:'In figure 2, consumer surplus changes by the area [E - C] if price goes from equilibrium to', ar:'في الشكل 2، يتغير فائض المستهلك بمقدار المنطقة [E - C] إذا انتقل السعر من التوازن إلى', opts:['P1.','P3.','< P1.','> P3.'], ans:0 },
+      { id:'c3_mcq_39', ch:3, num:39, type:'mcq', q:'The total of consumer plus producer surplus is _____ at the market equilibrium.', ar:'إجمالي فائض المستهلك زائد فائض المنتج يكون _____ عند توازن السوق.', opts:['Greatest','Smallest','Zero','negative'], ans:0 },
+      { id:'c3_mcq_40', ch:3, num:40, type:'mcq', q:'A deadweight loss occurs in a market', ar:'تحدث الخسارة الميتة (Deadweight loss) في السوق', opts:['only when there is overproduction','only when there is underproduction','when there is efficient production','when there is underproduction or overproduction'], ans:0, exp:'تنبيه: مفتاح الإجابة في ملف التست بانك الأصلي يحدد (A)، بينما اقتصادياً تحدث الخسارة الميتة عند نقص أو زيادة الإنتاج (D) — راجع دكتور المادة للتأكد.' },
+
+      // ==================== CHAPTER 4: TRUE/FALSE (17) ====================
+      { id:'c4_tf_1', ch:4, num:1, type:'tf', q:'A positive cross-price elasticity between two goods implies that the two goods are substitutes.', ar:'تعني مرونة السعر المتقاطعة الموجبة بين سلعتين أنهما بديلتان.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_2', ch:4, num:2, type:'tf', q:'A positive cross-price elasticity between two goods implies that the two goods are complements.', ar:'تشير مرونة السعر المتقاطعة الموجبة بين سلعتين إلى أنهما مكملتان.', opts:TF_OPTS, ans:1 },
+      { id:'c4_tf_3', ch:4, num:3, type:'tf', q:'Inferior goods will experience increasing demand when incomes increase.', ar:'ستشهد السلع الرديئة طلباً متزايداً عند زيادة الدخل.', opts:TF_OPTS, ans:1 },
+      { id:'c4_tf_4', ch:4, num:4, type:'tf', q:'If a group has a negative elasticity of labor supply (above some income level), then continued increases in wages will result in decreases in the quantity of labor supplied.', ar:'إذا كانت مرونة عرض العمالة سلبية فوق مستوى دخل معين، فإن استمرار زيادة الأجور يؤدي لانخفاض كمية العمالة المعروضة.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_5', ch:4, num:5, type:'tf', q:'When the slope of a demand curve is constant, price elasticity of demand is constant as well.', ar:'عندما يكون ميل منحنى الطلب ثابتاً، فإن مرونة الطلب السعرية ثابتة أيضاً.', opts:TF_OPTS, ans:1 },
+      { id:'c4_tf_6', ch:4, num:6, type:'tf', q:'A demand curve with continuously changing slope over all quantity values can have a constant price elasticity of demand.', ar:'يمكن لمنحنى طلب ذي ميل متغير باستمرار أن يمتلك مرونة سعرية ثابتة للطلب.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_7', ch:4, num:7, type:'tf', q:'A demand curve with constant slope over all quantity values can have a continuously changing price elasticity of demand.', ar:'يمكن لمنحنى طلب ذي ميل ثابت أن يمتلك مرونة سعرية متغيرة باستمرار للطلب.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_8', ch:4, num:8, type:'tf', q:'Price elasticity of demand is calculated using the change in quantity demanded and the change in price.', ar:'يتم حساب مرونة الطلب السعرية باستخدام التغير في الكمية المطلوبة والتغير في السعر (وليس النسبة المئوية للتغير).', opts:TF_OPTS, ans:1 },
+      { id:'c4_tf_9', ch:4, num:9, type:'tf', q:'The price elasticity of demand is generally negative to reflect the indirect relationship between the quantity demanded of a good and its price.', ar:'مرونة الطلب السعرية سلبية بشكل عام لتعكس العلاقة العكسية بين الكمية المطلوبة والسعر.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_10', ch:4, num:10, type:'tf', q:'Perfectly inelastic demand is graphed as a vertical line.', ar:'يُرسم الطلب غير المرن تماماً كخط عمودي.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_11', ch:4, num:11, type:'tf', q:'Perfectly elastic demand is graphed as a horizontal line.', ar:'يُرسم الطلب المرن تماماً كخط أفقي.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_12', ch:4, num:12, type:'tf', q:'When demand is elastic, an increase in price will result in an increase in total revenue.', ar:'عندما يكون الطلب مرناً، تؤدي الزيادة في السعر إلى زيادة إجمالي الإيرادات.', opts:TF_OPTS, ans:1 },
+      { id:'c4_tf_13', ch:4, num:13, type:'tf', q:'When demand is elastic, a decrease in price will result in an increase in total revenue.', ar:'عندما يكون الطلب مرناً، يؤدي انخفاض السعر إلى زيادة إجمالي الإيرادات.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_14', ch:4, num:14, type:'tf', q:'When demand is inelastic, an increase in price will result in an increase in total revenue.', ar:'عندما يكون الطلب غير مرن، تؤدي الزيادة في السعر إلى زيادة إجمالي الإيرادات.', opts:TF_OPTS, ans:0 },
+      { id:'c4_tf_15', ch:4, num:15, type:'tf', q:'When demand is inelastic, a decrease in price will result in an increase in total revenue.', ar:'عندما يكون الطلب غير مرن، يؤدي انخفاض السعر إلى زيادة إجمالي الإيرادات.', opts:TF_OPTS, ans:1 },
+      { id:'c4_tf_16', ch:4, num:16, type:'tf', q:'When demand is unit elastic, an increase in price will result in an increase in total revenue.', ar:'عندما يكون الطلب أحادي المرونة، تؤدي الزيادة في السعر إلى زيادة إجمالي الإيرادات.', opts:TF_OPTS, ans:1 },
+      { id:'c4_tf_17', ch:4, num:17, type:'tf', q:'When demand is unit elastic, a decrease in price will result in no change in total revenue.', ar:'عندما يكون الطلب أحادي المرونة، لن يؤدي انخفاض السعر إلى أي تغير في إجمالي الإيرادات.', opts:TF_OPTS, ans:0 },
+
+      // ==================== CHAPTER 4: MULTIPLE CHOICE (69) ====================
+      { id:'c4_mcq_1', ch:4, num:1, type:'mcq', fig:'ch4_fig1', q:'Refer to Figure 1 below. The demand for tickets is', ar:'راجع الشكل 1. الطلب على التذاكر هو', opts:['perfectly price elastic.','perfectly price inelastic.','unit price elastic.','perfectly income inelastic.'], ans:1 },
+      { id:'c4_mcq_2', ch:4, num:2, type:'mcq', q:'Demand determines price entirely when', ar:'يحدد الطلب السعر تماماً عندما يكون', opts:['demand is downward sloping.','demand is perfectly inelastic.','supply is perfectly inelastic.','supply is perfectly elastic.'], ans:2 },
+      { id:'c4_mcq_3', ch:4, num:3, type:'mcq', q:'A perfectly price elastic supply curve will be a _____ line.', ar:'منحنى العرض المرن سعرياً تماماً سيكون خطاً _____.', opts:['Horizontal','Vertical','upward sloping','downward sloping'], ans:0 },
+      { id:'c4_mcq_4', ch:4, num:4, type:'mcq', q:'A perfectly price elastic demand curve will be a _____ line.', ar:'منحنى الطلب المرن سعرياً تماماً سيكون خطاً _____.', opts:['Horizontal','Vertical','positively sloped','negatively sloped'], ans:0 },
+      { id:'c4_mcq_5', ch:4, num:5, type:'mcq', q:'A _____ line is a perfectly price inelastic demand curve.', ar:'الخط _____ هو منحنى طلب غير مرن سعرياً تماماً.', opts:['Horizontal','Vertical','positively sloped','negatively sloped'], ans:1 },
+      { id:'c4_mcq_6', ch:4, num:6, type:'mcq', q:'When the price of radios decreases 5%, quantity demanded increases 5%. The price elasticity of demand for radios is _____ and total revenue from radio sales will _____.', ar:'عندما ينخفض سعر أجهزة الراديو 5% وتزداد الكمية المطلوبة 5%، تكون المرونة _____ وإجمالي الإيرادات _____.', opts:['elastic; decrease','elastic; increase','inelastic; decrease','unit elastic; not change'], ans:3 },
+      { id:'c4_mcq_7', ch:4, num:7, type:'mcq', q:'When the price of fresh fish increases 10%, quantity demanded decreases 5%. The price elasticity of demand for fresh fish is _____ and total revenue from fresh fish sales will _____.', ar:'عندما يزيد سعر الأسماك الطازجة 10% وتنخفض الكمية المطلوبة 5%، تكون المرونة _____ وإجمالي الإيرادات _____.', opts:['inelastic; increase','inelastic; decrease','elastic; decrease','elastic; increase'], ans:0 },
+      { id:'c4_mcq_8', ch:4, num:8, type:'mcq', q:'When the price of fresh fish increases 10%, quantity demanded is unchanged. The price elasticity of demand for fresh fish is', ar:'عندما يزيد سعر الأسماك الطازجة 10% ولا تتغير الكمية المطلوبة، فإن مرونة الطلب هي', opts:['perfectly inelastic.','elastic.','inelastic.','unitary elastic.'], ans:0 },
+      { id:'c4_mcq_9', ch:4, num:9, type:'mcq', q:'When the price of coffee increases 5%, quantity demanded decreases 10%. The price elasticity of demand for coffee is _____ and total revenue from coffee sales will _____.', ar:'عندما يرتفع سعر البن 5% وتنخفض الكمية المطلوبة 10%، تكون المرونة _____ وإجمالي الإيرادات _____.', opts:['inelastic; increase','inelastic; decrease','elastic; increase','elastic; decrease'], ans:3 },
+      { id:'c4_mcq_10', ch:4, num:10, type:'mcq', q:'The ABC Computer Company wants to increase the quantity of computers it sells by 5%. If the price elasticity of demand is -2.5, the company must', ar:'ترغب شركة ABC في زيادة مبيعاتها 5%. إذا كانت مرونة الطلب السعرية -2.5، يجب على الشركة', opts:['increase price by 2.0%.','decrease price by 2.0%.','increase price by 0.5%.','decrease price by 0.5%.'], ans:1, exp:'%ΔP = %ΔQ / Ed = 5% / -2.5 = -2.0% (decrease by 2.0%)' },
+      { id:'c4_mcq_11', ch:4, num:11, type:'mcq', q:'A government wants to reduce electricity consumption by 10%. The price elasticity of demand for electricity is -5. The government must _____ the price of electricity by _____.', ar:'تريد حكومة خفض استهلاك الكهرباء 10% ومرونة الطلب -5. يجب عليها _____ السعر بمقدار _____.', opts:['raise; 2.0%','raise; 0.5%','raise; 1.25%','lower; 0.5%'], ans:0, exp:'%ΔP = -10% / -5 = +2.0%' },
+      { id:'c4_mcq_12', ch:4, num:12, type:'mcq', q:'A government wants to reduce electricity consumption by 5%. The price elasticity of demand for electricity is -0.5. The government must _____ the price of electricity by _____.', ar:'تريد حكومة خفض استهلاك الكهرباء 5% ومرونة الطلب -0.5. يجب عليها _____ السعر بمقدار _____.', opts:['raise; 10.0%','raise; 1.0%','raise; 0.1%','lower; 0.5%'], ans:0, exp:'%ΔP = -5% / -0.5 = +10.0%' },
+      { id:'c4_mcq_13', ch:4, num:13, type:'mcq', q:'The price elasticity of demand for bottled water in Texas is -2, and the price elasticity of demand for bottled water in California is -0.5. In other words, demand in Texas is _____ and demand in California is _____.', ar:'مرونة الطلب على المياه المعبأة في تكساس -2 وفي كاليفورنيا -0.5. إذاً الطلب في تكساس _____ وفي كاليفورنيا _____.', opts:['elastic; inelastic','inelastic; elastic','elastic; unit elastic','inelastic; unit inelastic'], ans:0 },
+      { id:'c4_mcq_14', ch:4, num:14, type:'mcq', q:'The price elasticity of demand for heart transplants is perfectly inelastic. Thus, the price elasticity of demand for heart transplants is', ar:'مرونة الطلب السعرية لعمليات زراعة القلب غير مرنة تماماً، وبالتالي تساوي', opts:['0.0.','1.0.','-1.0.','-100.0.'], ans:0 },
+      { id:'c4_mcq_15', ch:4, num:15, type:'mcq', q:'If the supply of oranges is unit elastic, the price elasticity of supply of oranges is', ar:'إذا كان عرض البرتقال أحادي المرونة، فإن مرونة العرض السعرية هي', opts:['0.0.','1.0.','-1.0.','-100.0.'], ans:1 },
+      { id:'c4_mcq_16', ch:4, num:16, type:'mcq', q:'If the cross elasticity between two goods is 0.70, we know that', ar:'إذا كانت المرونة المتقاطعة بين سلعتين 0.70، فإننا نعلم أن', opts:['one of the two goods must be an inferior good.','both goods are inferior goods.','the goods are complements.','the goods are substitutes.'], ans:3 },
+      { id:'c4_mcq_17', ch:4, num:17, type:'mcq', q:'About those goods that have negative income elasticities: Economists refer to them as', ar:'السلع ذات مرونة الدخل السلبية يشير إليها الاقتصاديون بأنها', opts:['normal goods.','inferior goods.','complementary goods.','substitute goods.'], ans:1 },
+      { id:'c4_mcq_18', ch:4, num:18, type:'mcq', q:'If the cross elasticity between two goods is -0.75, we know that', ar:'إذا كانت المرونة المتقاطعة بين سلعتين -0.75، فإننا نعلم أن', opts:['one of the two goods must be an inferior good.','both goods are inferior goods.','the goods are complements.','the goods are substitutes.'], ans:2 },
+      { id:'c4_mcq_19', ch:4, num:19, type:'mcq', q:'If the quantity of lawn mowers demanded falls from 100 to 60 in response to an increase in the price of mowers from $100 to $140, then we know that the price elasticity of demand for lawn mowers within the price range $100 and $140 is:', ar:'انخفضت الكمية المطلوبة من جزازات العشب من 100 إلى 60 عند ارتفاع السعر من 100$ إلى 140$. مرونة الطلب السعرية تساوي:', opts:['0.25.','3.00.','2.25.','1.50.'], ans:3, exp:'%ΔQ = (100-60)/80 = 50%; %ΔP = (140-100)/120 = 33.33%; Ed = 50% / 33.33% = 1.50 → Demand is elastic.' },
+      { id:'c4_mcq_20', ch:4, num:20, type:'mcq', q:'If quantity demanded falls by 4.3% when price rises by 20%, the price elasticity of demand is', ar:'إذا انخفضت الكمية المطلوبة بنسبة 4.3% عند ارتفاع السعر 20%، فإن مرونة الطلب السعرية', opts:['0.215','0.2','0.1','0.05'], ans:0, exp:'Ed = 4.3% / 20% = 0.215' },
+      { id:'c4_mcq_21', ch:4, num:21, type:'mcq', q:'The price rises from $4 to $6 and quantity demanded falls from 120 to 80. Then, price elasticity of demand equals:', ar:'يرتفع السعر من 4$ إلى 6$ وتنخفض الكمية المطلوبة من 120 إلى 80. فإن مرونة الطلب السعرية تساوي:', opts:['0.25','0.50','-1.00','1.00'], ans:3, exp:'%ΔP = (6-4)/5 = 40%; %ΔQ = (120-80)/100 = 40%; Ed = 40/40 = 1.00 → Unit elastic.' },
+      { id:'c4_mcq_22', ch:4, num:22, type:'mcq', q:"Ahmed's income rises from $20,000 to $22,000 and the quantity of hamburger he buys each week falls from 2 pounds to 1 pound. Then, income elasticity equals:", ar:'يرتفع دخل أحمد من 20,000$ إلى 22,000$ وتنخفض كمية الهامبرغر من 2 إلى 1 رطل أسبوعياً. مرونة الدخل تساوي:', opts:['4.50','3.50','-7.00','-3.00'], ans:2, exp:'%ΔQ = (1-2)/1.5 = -66.67%; %ΔI = (22000-20000)/21000 = 9.52%; Ei = -66.67% / 9.52% = -7.00 → Negative (Inferior good).' },
+      { id:'c4_mcq_23', ch:4, num:23, type:'mcq', q:'The price of apples rises from $1.00 per pound to $1.50 per pound. As a result, the quantity of oranges demanded rises from 8,000 per week to 9,500. Then, the cross-price elasticity equals:', ar:'ارتفع سعر التفاح من 1.00$ إلى 1.50$ فارتفعت الكمية المطلوبة من البرتقال من 8000 إلى 9500. مرونة السعر المتقاطعة تساوي:', opts:['0.50','0.43','0.70','-3.00'], ans:1, exp:'%ΔQ(oranges) = (9500-8000)/8750 = 17.14%; %ΔP(apples) = (1.50-1.00)/1.25 = 40%; E_xy = 17.14% / 40% = 0.43 → Positive (Substitutes).' },
+      { id:'c4_mcq_24', ch:4, num:24, type:'mcq', q:'The price of milk increases from $2.85 per gallon to $3.15 per gallon and the quantity supplied rises from 9,000 to 11,000 gallons per month. Then, the price elasticity of supply equals:', ar:'ارتفع سعر الحليب من 2.85$ إلى 3.15$ وارتفعت الكمية المعروضة من 9000 إلى 11000. مرونة العرض السعرية تساوي:', opts:['2.25','4.30','2.00','-2.00'], ans:2, exp:'%ΔP = (3.15-2.85)/3.00 = 10%; %ΔQs = (11000-9000)/10000 = 20%; Es = 20% / 10% = 2.00 → Supply is elastic.' },
+      { id:'c4_mcq_25', ch:4, num:25, type:'mcq', q:'The price rises from $6 to $8 and quantity demanded falls from 140 to 80. Then, price elasticity of demand equals:', ar:'ارتفع السعر من 6$ إلى 8$ وانخفضت الكمية المطلوبة من 140 إلى 80. مرونة الطلب السعرية تساوي:', opts:['0.25','0.50','-1.00','1.91'], ans:3, exp:'%ΔP = (8-6)/7 = 28.57%; %ΔQ = (140-80)/110 = 54.55%; Ed = 54.55 / 28.57 = 1.91 → Demand is elastic.' },
+      { id:'c4_mcq_26', ch:4, num:26, type:'mcq', q:"Ahmed's income rises from $20,000 to $25,000 and the quantity of hamburger he buys each week falls from 5 pounds to 2 pounds. Then, income elasticity equals:", ar:'ارتفع دخل أحمد من 20,000$ إلى 25,000$ وانخفضت كمية الهامبرغر من 5 إلى 2 رطل. مرونة الدخل تساوي:', opts:['4.50','3.50','-7.00','-3.86'], ans:3, exp:'%ΔQ = (2-5)/3.5 = -85.71%; %ΔI = (25000-20000)/22500 = 22.22%; Ei = -85.71% / 22.22% = -3.86 → Inferior good.' },
+      { id:'c4_mcq_27', ch:4, num:27, type:'mcq', q:'The price rises from $6 to $8 and quantity demanded falls from 140 to 120. Then, the price elasticity of demand equals:', ar:'ارتفع السعر من 6$ إلى 8$ وانخفضت الكمية المطلوبة من 140 إلى 120. مرونة الطلب السعرية تساوي:', opts:['1.50','2.50','0.54','3.00'], ans:2, exp:'%ΔP = (8-6)/7 = 28.57%; %ΔQ = (140-120)/130 = 15.38%; Ed = 15.38% / 28.57% = 0.54 → Demand is inelastic.' },
+      { id:'c4_mcq_28', ch:4, num:28, type:'mcq', q:'Suppose that the Slope equals 2, the Price equals 8, and quantity supplied equals 2. What is the Price elasticity of supply and its interpretation?', ar:'افترض أن الميل يساوي 2، السعر يساوي 8، والكمية المعروضة تساوي 2. احسب المرونة السعرية للعرض وفسرها.', opts:['2.00 — supply is elastic','0.50 — supply is inelastic','1.00 — supply is unit elastic','4.00 — supply is elastic'], ans:0, exp:'Es = (P/Q) × (1/Slope) = (8/2) × (1/2) = 2.00 → Supply is elastic. (سؤال حسابي في التست بانك تم تحويله لاختيارات للتدريب التفاعلي)' },
+      { id:'c4_mcq_29', ch:4, num:29, type:'mcq', q:'Suppose that the price of ice cream rises by 10% and quantity demanded falls by 20%. Then, the price elasticity of demand equals:', ar:'لنفترض أن سعر الآيس كريم ارتفع 10% وانخفضت الكمية المطلوبة 20%. فإن مرونة الطلب السعرية تساوي:', opts:['2.00','3.00','-1.00','4.00'], ans:0, exp:'Ed = 20% / 10% = 2.00 → Demand is elastic.' },
+      { id:'c4_mcq_30', ch:4, num:30, type:'mcq', fig:'ch4_fig2', q:'Refer to Figure 2. If the price of a hamburger is increased from $8 to $10, the price elasticity of demand equals', ar:'راجع الشكل 2. إذا زاد سعر الهامبرغر من 8$ إلى 10$، فإن مرونة الطلب السعرية تساوي', opts:['-0.33','-3.0','-30.','-300'], ans:1, exp:'%ΔP = (10-8)/9 = +2/9; %ΔQ = (1-2)/1.5 = -2/3; Ed = (-2/3) / (2/9) = -3.0' },
+      { id:'c4_mcq_31', ch:4, num:31, type:'mcq', fig:'ch4_fig2', q:'Refer to Figure 2. If the price of a hamburger is increased from $2 to $4, the price elasticity of demand equals', ar:'راجع الشكل 2. إذا زاد سعر الهامبرغر من 2$ إلى 4$، فإن مرونة الطلب السعرية تساوي', opts:['-0.33','-2.0','-3.0','-5.0'], ans:0, exp:'%ΔP = (4-2)/3 = 66.67%; %ΔQ = (4-5)/4.5 = -22.22%; Ed = -22.22% / 66.67% = -0.33' },
+      { id:'c4_mcq_32', ch:4, num:32, type:'mcq', fig:'ch4_fig2', q:'Refer to Figure 2. At Point C the price elasticity of demand is -1. Along line segment EC of the demand curve, the demand is', ar:'راجع الشكل 2. عند النقطة C المرونة -1. على طول الجزء EC من منحنى الطلب، يكون الطلب', opts:['elastic.','unit elastic.','inelastic.','either elastic or inelastic, depending on whether price increases or decreases.'], ans:2 },
+      { id:'c4_mcq_33', ch:4, num:33, type:'mcq', fig:'ch4_fig2', q:'Refer to Figure 2. At Point C the price elasticity of demand is -1. Along line segment AB of the demand curve, the demand is', ar:'راجع الشكل 2. عند النقطة C المرونة -1. على طول الجزء AB من منحنى الطلب، يكون الطلب', opts:['elastic.','unit elastic.','inelastic.','either elastic or inelastic, depending on whether price increases or decreases.'], ans:0 },
+      { id:'c4_mcq_34', ch:4, num:34, type:'mcq', fig:'ch4_fig3', q:'Refer to Figure 3. Use the midpoint formula. If the price of a gardenburger is increased from $8 to $10, the price elasticity of demand equals _____ and demand is _____.', ar:'راجع الشكل 3 (صيغة نقطة الوسط). إذا زاد سعر غاردن برغر من 8$ إلى 10$، فإن المرونة تساوي _____ والطلب _____.', opts:['4.5; elastic','-0.5; inelastic','-4.5; elastic','-9.0; inelastic'], ans:2, exp:'Q changes 3→1 (%ΔQ = -100%), P changes 8→10 (%ΔP = +22.22%), Ed = -4.5 (elastic)' },
+      { id:'c4_mcq_35', ch:4, num:35, type:'mcq', fig:'ch4_fig3', q:'Refer to Figure 3. Use the midpoint formula. If the price of a gardenburger is increased from $6 to $8, the price elasticity of demand equals _____ and demand is _____.', ar:'راجع الشكل 3 (صيغة نقطة الوسط). إذا زاد السعر من 6$ إلى 8$، فإن المرونة تساوي _____ والطلب _____.', opts:['-0.57; inelastic','-1.75; elastic','-1.9; inelastic','-2.0; elastic'], ans:1, exp:'Q changes 5→3 (%ΔQ = -50%), P changes 6→8 (%ΔP = +28.57%), Ed = -1.75 (elastic)' },
+      { id:'c4_mcq_36', ch:4, num:36, type:'mcq', fig:'ch4_fig3', q:'Refer to Figure 3. Using the midpoint formula, if the price of a gardenburger is decreased from $7 to $6, the price elasticity of demand equals _____ and the decrease results in a(n) _____ in total revenue.', ar:'راجع الشكل 3. إذا انخفض السعر من 7$ إلى 6$، فإن المرونة تساوي _____ ويؤدي ذلك إلى _____ في إجمالي الإيرادات.', opts:['-0.13; decrease','-0.69; increase','-1.44; increase','-13; increase'], ans:2, exp:'Q changes 4→5 (%ΔQ = 22.22%), P changes 7→6 (%ΔP = -15.38%), Ed = -1.44 (elastic → price drop increases TR)' },
+      { id:'c4_mcq_37', ch:4, num:37, type:'mcq', q:'The owner of a local hot dog stand has estimated that if he lowers the price of hot dogs from $2.00 to $1.50, he will increase sales from 400 to 500 hot dogs per day. Using the midpoint formula, the demand for hot dogs is', ar:'إذا خفض بائع الهوت دوج السعر من 2.00$ إلى 1.50$ تزيد المبيعات من 400 إلى 500 يومياً. باستخدام نقطة الوسط، الطلب هو', opts:['elastic.','inelastic.','unit elastic.','perfectly elastic.'], ans:1, exp:'%ΔQ = 100/450 = 22.2%; %ΔP = -0.50/1.75 = -28.6%; |Ed| = 0.78 < 1 (inelastic)' },
+      { id:'c4_mcq_38', ch:4, num:38, type:'mcq', q:'At a price of $11, quantity demanded is 90; and at a price of $9, quantity demanded is 110. Since total revenue _____ by the price decrease, demand must be _____.', ar:'بسعر 11$ الكمية 90 وبسعر 9$ الكمية 110. بما أن إجمالي الإيرادات _____ مع انخفاض السعر، يجب أن يكون الطلب _____.', opts:['is increased; elastic','is decreased; inelastic','is unchanged; unit elastic','is unchanged; elastic'], ans:2, exp:'TR1 = 11×90 = $990; TR2 = 9×110 = $990 (unchanged → unit elastic)' },
+      { id:'c4_mcq_39', ch:4, num:39, type:'mcq', q:'At a price of $20, a store can sell 24 picture frames a day. At a price of $18 the store can sell 33 picture frames a day. Since total revenue _____ by the price decrease, demand must be _____.', ar:'بسعر 20$ يبيع المتجر 24 إطاراً وبسعر 18$ يبيع 33 إطاراً. بما أن الإيرادات _____ بانخفاض السعر، فالطلب _____.', opts:['is increased; elastic','is increased; inelastic','is increased; unit elastic','is decreased; elastic'], ans:0, exp:'TR1 = 20×24 = $480; TR2 = 18×33 = $594 (increased → elastic)' },
+      { id:'c4_mcq_40', ch:4, num:40, type:'mcq', q:'Price and total revenue move in inverse directions when demand is', ar:'يتحرك السعر وإجمالي الإيرادات في اتجاهين متعاكسين عندما يكون الطلب', opts:['price elastic.','price inelastic.','unit price elastic.','perfectly price inelastic.'], ans:0 },
+      { id:'c4_mcq_41', ch:4, num:41, type:'mcq', q:'Price and total revenue are directly related when demand is', ar:'يرتبط السعر وإجمالي الإيرادات طردياً عندما يكون الطلب', opts:['price elastic.','price inelastic.','unit price elastic.','perfectly price inelastic.'], ans:1 },
+      { id:'c4_mcq_42', ch:4, num:42, type:'mcq', q:'Total revenue decreases if price _____ and demand is _____.', ar:'ينخفض إجمالي الإيرادات إذا _____ السعر وكان الطلب _____.', opts:['falls; elastic','falls; inelastic','rises; inelastic','rises; unit elastic'], ans:1 },
+      { id:'c4_mcq_43', ch:4, num:43, type:'mcq', q:'Total revenue increases if price _____ and demand is _____.', ar:'يزيد إجمالي الإيرادات إذا _____ السعر وكان الطلب _____.', opts:['falls; inelastic','falls; elastic','rises; elastic','rises; unit elastic'], ans:1 },
+      { id:'c4_mcq_44', ch:4, num:44, type:'mcq', fig:'ch4_fig4', q:'Refer to Figure 4. The demand for milkshakes is unit elastic at Point C. If a store reduces the price of a milkshake from P3 to P4, its total revenue will', ar:'راجع الشكل 4. الطلب على الميلك شيك أحادي المرونة عند C. إذا خفض المتجر السعر من P3 إلى P4، فإن إجمالي الإيرادات', opts:['increase.','decrease.','remain constant.','either increase or decrease.'], ans:1 },
+      { id:'c4_mcq_45', ch:4, num:45, type:'mcq', fig:'ch4_fig4', q:'Refer to Figure 4. The demand for milkshakes is unit elastic at Point C. If the milkshake price falls from P1 to P2, total revenue will', ar:'راجع الشكل 4. الطلب أحادي المرونة عند C. إذا انخفض السعر من P1 إلى P2، فإن إجمالي الإيرادات', opts:['increase.','decrease.','remain constant.','either increase or decrease.'], ans:0 },
+      { id:'c4_mcq_46', ch:4, num:46, type:'mcq', fig:'ch4_fig4', q:'Refer to Figure 4. Along the given demand curve, which of the following is true?', ar:'راجع الشكل 4. على طول منحنى الطلب الموضح، أي مما يلي صحيح؟', opts:['Demand is less elastic along the segment AB than the segment EF.','Demand is less elastic along the segment EF than the segment AB.','Since the demand curve is linear, the price elasticity of demand between each of the points is the same.','It is impossible to tell with the given diagram.'], ans:1 },
+      { id:'c4_mcq_47', ch:4, num:47, type:'mcq', q:'A firm is currently producing in the inelastic portion of its demand curve. What course of action do you recommend for it assuming it wants to raise revenue?', ar:'شركة تنتج حالياً في الجزء غير المرن من منحنى الطلب. ماذا تنصحها لزيادة الإيرادات؟', opts:['Continue producing at the current output level, because it maximizes its total revenue by producing in the inelastic portion of its demand curve.','Reduce price, because if it reduces price and demand is inelastic, total revenue will increase.','Increase price, because if it increases price and demand is inelastic, total revenue will increase.','Continue selling at the same price, but increase the amount it produces.'], ans:2 },
+      { id:'c4_mcq_48', ch:4, num:48, type:'mcq', q:'A firm is currently producing in the elastic portion of its demand curve. What course of action do you recommend for it assuming it wants to raise revenue?', ar:'شركة تنتج حالياً في الجزء المرن من منحنى الطلب. ماذا تنصحها لزيادة الإيرادات؟', opts:['Continue producing at the current output level, because it maximizes its total revenue by producing in the elastic portion of its demand curve.','Reduce price, because if it reduces price and demand is elastic, total revenue will increase.','Increase price, because if it increases price and demand is elastic, total revenue will increase.','Continue selling at the same price, but increase the amount it produces.'], ans:1 },
+      { id:'c4_mcq_49', ch:4, num:49, type:'mcq', q:'When there are more substitutes for a product, the _____ for the product is _____.', ar:'عندما تتوفر بدائل أكثر لمنتج ما، فإن _____ للمنتج يكون _____.', opts:['demand; less price elastic','demand; more price elastic','income elasticity; greater','income elasticity; smaller'], ans:1 },
+      { id:'c4_mcq_50', ch:4, num:50, type:'mcq', q:'The more time that elapses, the', ar:'كلما مر وقت أطول، فإن', opts:['less price elastic is the demand for the product.','more price elastic is the demand for the product.','greater the income elasticity of demand for a product.','smaller the income elasticity of demand for a product.'], ans:1 },
+      { id:'c4_mcq_51', ch:4, num:51, type:'mcq', q:'The determinants of elasticity include', ar:'محددات المرونة تشمل', opts:['availability of substitutes.','price relative to income.','time.','all of the above'], ans:3 },
+      { id:'c4_mcq_52', ch:4, num:52, type:'mcq', q:'The income elasticity of demand', ar:'مرونة الطلب الدخلية', opts:['measures the change in income necessary for a given change in quantity demanded.','measures the responsiveness of income to changes in quantity demanded.','measures the responsiveness of quantity demanded to changes in income.','is the ratio of the percentage change in income to the percentage change in quantity demanded.'], ans:2 },
+      { id:'c4_mcq_53', ch:4, num:53, type:'mcq', q:'If income increases by 10% and, in response, the quantity of housing demanded increases by 7%, then the income elasticity of demand for housing is', ar:'إذا زاد الدخل 10% وزادت كمية المساكن المطلوبة 7%، فإن مرونة الدخل للإسكان هي', opts:['-0.7','-1','0.7','1.43'], ans:2, exp:'Income elasticity = 7% / 10% = 0.7' },
+      { id:'c4_mcq_54', ch:4, num:54, type:'mcq', q:'The income elasticity of demand for education is 3.5. Thus, a 4% increase in income will', ar:'مرونة الدخل للطلب على التعليم 3.5. بالتالي فإن زيادة الدخل بنسبة 4% ستؤدي إلى', opts:['decrease the quantity of education demanded by 3.5%.','decrease the quantity of education demanded by 14%.','increase the quantity of education demanded by 4%.','increase the quantity of education demanded by 14%.'], ans:3, exp:'3.5 × 4% = 14% increase' },
+      { id:'c4_mcq_55', ch:4, num:55, type:'mcq', q:'The income elasticity of demand for low-quality beef is -2. Thus, an 8% decrease in the quantity of low-quality beef demanded', ar:'مرونة الدخل للحوم البقر منخفضة الجودة هي -2. بالتالي انخفاض الكمية المطلوبة بنسبة 8% هو', opts:['is the result of a decrease in income of 4%.','is the result of an increase in income of 0.25%.','is the result of an increase in income of 4%.','is unrelated to any change in income.'], ans:2, exp:'%ΔI = -8% / -2 = +4% increase in income' },
+      { id:'c4_mcq_56', ch:4, num:56, type:'mcq', q:'Assume you earn $20,000 a year and your favorite sports magazine costs you $100 a year. Your demand for the sports magazine is likely to be', ar:'افترض أن دخلك 20,000$ سنوياً وتكلفك المجلة الرياضية 100$ سنوياً. من المرجح أن يكون طلبك عليها', opts:['elastic.','inelastic.','perfectly elastic.','perfectly inelastic.'], ans:0 },
+      { id:'c4_mcq_57', ch:4, num:57, type:'mcq', q:'Assume you earn $75,000 a year and your favorite entertainment magazine costs you $25 a year. Your demand for the entertainment magazine is likely to be', ar:'افترض أن دخلك 75,000$ سنوياً وتكلفك المجلة الترفيهية 25$ سنوياً. من المرجح أن يكون طلبك عليها', opts:['elastic.','inelastic.','perfectly elastic.','perfectly inelastic.'], ans:1 },
+      { id:'c4_mcq_58', ch:4, num:58, type:'mcq', q:'Cross-price elasticity of demand measures the response in the', ar:'تقيس مرونة الطلب السعرية المتقاطعة الاستجابة في', opts:['price of a good to a change in the quantity of another good demanded.','income of consumers to the change in the price of goods.','quantity of one good demanded when the quantity demanded of another good changes.','quantity of one good demanded to a change in the price of another good.'], ans:3 },
+      { id:'c4_mcq_59', ch:4, num:59, type:'mcq', q:'If the quantity demanded of tea increases by 2% when the price of coffee increases by 6%, the cross-price elasticity of demand between tea and coffee is', ar:'إذا زادت الكمية المطلوبة من الشاي 2% عند ارتفاع سعر القهوة 6%، فإن المرونة المتقاطعة هي', opts:['-3.','0.33.','3.','12.'], ans:1, exp:'2% / 6% = 0.33 (Positive → Substitutes)' },
+      { id:'c4_mcq_60', ch:4, num:60, type:'mcq', q:'If the quantity demanded of bagels decreases by 8% when the price of croissants decreases by 16%, the cross-price elasticity of demand between bagels and croissants is', ar:'إذا انخفضت الكمية المطلوبة من البيغل 8% عند انخفاض سعر الكرواسون 16%، فإن المرونة المتقاطعة هي', opts:['0.5','-5','-2','2'], ans:0, exp:'(-8%) / (-16%) = +0.5 (Positive → Substitutes)' },
+      { id:'c4_mcq_61', ch:4, num:61, type:'mcq', q:'If the quantity demanded of peanut butter increases by 4% when the price of jelly decreases by 2%, the cross-price elasticity of demand between peanut butter and jelly is', ar:'إذا زادت الكمية المطلوبة من زبدة الفول السوداني 4% عند انخفاض سعر المربى 2%، فإن المرونة المتقاطعة هي', opts:['-4','-2','-0.5','2'], ans:1, exp:'4% / -2% = -2 (Negative → Complements)' },
+      { id:'c4_mcq_62', ch:4, num:62, type:'mcq', q:'If the cross-price elasticity of demand between fish and chicken is 2, then a 2% increase in the price of fish will result in a _____ in the quantity of chicken demanded.', ar:'إذا كانت المرونة المتقاطعة بين السمك والدجاج 2، فإن زيادة سعر السمك 2% تؤدي إلى _____ في الكمية المطلوبة من الدجاج.', opts:['1% increase','4% increase','10% increase','20% decrease'], ans:1, exp:'2 × 2% = 4% increase' },
+      { id:'c4_mcq_63', ch:4, num:63, type:'mcq', q:'The cross-price elasticity of demand between good X and good Y is -3. Given this information, which of the following statements is TRUE?', ar:'المرونة المتقاطعة بين السلعة X و Y هي -3. أي عبارة مما يلي صحيحة؟', opts:['The demand for goods X and Y is elastic.','Goods X and Y are substitutes.','Goods X and Y are complements.','The demand for goods X and Y is income elastic.'], ans:2 },
+      { id:'c4_mcq_64', ch:4, num:64, type:'mcq', q:'The cross-price elasticity of demand between good X and good Y is 0.5. Given this information, which of the following statements is TRUE?', ar:'المرونة المتقاطعة بين السلعة X و Y هي 0.5. أي عبارة مما يلي صحيحة؟', opts:['The demand for goods X and Y is inelastic.','Goods X and Y are substitutes.','Goods X and Y are complements.','The demand for goods X and Y is income inelastic.'], ans:1 },
+      { id:'c4_mcq_65', ch:4, num:65, type:'mcq', fig:'ch4_fig5', q:'Refer to Figure 5. As the price of W increased, the demand for Y shifted from D1 to D2. The cross-price elasticity of demand between W and Y is', ar:'راجع الشكل 5. مع ارتفاع سعر W تحول الطلب على Y من D1 إلى D2. المرونة المتقاطعة بين W و Y هي', opts:['positive.','negative.','zero.','indeterminate from this information.'], ans:0 },
+      { id:'c4_mcq_66', ch:4, num:66, type:'mcq', q:'In output markets, the elasticity of supply tends to be', ar:'في أسواق المخرجات، تميل مرونة العرض لأن تكون', opts:['negative.','zero.','positive.','decreasing at an increasing rate.'], ans:2 },
+      { id:'c4_mcq_67', ch:4, num:67, type:'mcq', q:'If the elasticity of labor supply is positive, the labor-supply curve would be', ar:'إذا كانت مرونة عرض العمالة موجبة، فسيكون منحنى عرض العمالة', opts:['horizontal.','vertical.','downward sloping.','upward sloping.'], ans:3 },
+      { id:'c4_mcq_68', ch:4, num:68, type:'mcq', fig:'ch4_fig6', q:'Refer to Figure 6. The market is initially in equilibrium at Point A (where price = $7 and quantity = 12 thousand pizzas) and supply shifts from S1 to S2. Which of the following statements is TRUE?', ar:'راجع الشكل 6. السوق في توازن عند A (السعر 7$ والكمية 12 ألف بيتزا) ثم ينتقل العرض من S1 إلى S2. أي العبارات صحيحة؟', opts:['Price will still serve as a rationing device causing quantity supplied to exceed 12 thousand pizzas.','There is no need for price to serve as a rationing device in this case because the new equilibrium quantity exceeds the original equilibrium quantity.','Price will still serve as a rationing device causing quantity demanded to fall from 12 to 10 thousand pizzas.','The market cannot move to a new equilibrium until there is also a change in supply.'], ans:2 },
+      { id:'c4_mcq_69', ch:4, num:69, type:'mcq', q:'At a price of $4, quantity supplied is 100; and at a price of $6, quantity supplied is 120. Using the midpoint formula, the price elasticity of supply is _____ and supply is _____.', ar:'بسعر 4$ الكمية المعروضة 100 وبسعر 6$ الكمية 120. بصيغة نقطة الوسط مرونة العرض هي _____ والعرض _____.', opts:['0.1; inelastic','0.45; inelastic','2.2; elastic','10; elastic'], ans:1, exp:'%ΔP = (6-4)/5 = 40%; %ΔQs = (120-100)/110 = 18.18%; Es = 18.18% / 40% = 0.45 (inelastic)' },
+
+      // ==================== CHAPTER 5: TRUE/FALSE (15) ====================
+      { id:'c5_tf_1', ch:5, num:1, type:'tf', q:'Assuming the properties of normal indifference curves, a consumer will maximize his utility where his indifference curve is just tangent to his budget constraint.', ar:'بافتراض خصائص منحنيات السواء العادية، يعظم المستهلك منفعته عندما يكون منحنى السواء مماساً لقيد ميزانيته.', opts:TF_OPTS, ans:0 },
+      { id:'c5_tf_2', ch:5, num:2, type:'tf', q:'When the price of a good increases, the budget constraint does not change.', ar:'عندما يرتفع سعر سلعة ما، لا يتغير قيد الميزانية.', opts:TF_OPTS, ans:1 },
+      { id:'c5_tf_3', ch:5, num:3, type:'tf', q:'When the price of a good decreases, the budget constraint shifts out parallel to the original budget constraint.', ar:'عندما ينخفض سعر سلعة ما، يتحول قيد الميزانية للخارج بشكل موازٍ لقيد الميزانية الأصلي.', opts:TF_OPTS, ans:1 },
+      { id:'c5_tf_4', ch:5, num:4, type:'tf', q:'Assuming a perfectly competitive market implies that households have perfect knowledge of qualities and prices of everything available in the market.', ar:'افتراض سوق تنافسية كاملة يعني أن الأسر لديها معرفة تامة بجودة وأسعار كل ما هو متوفر في السوق.', opts:TF_OPTS, ans:0 },
+      { id:'c5_tf_5', ch:5, num:5, type:'tf', q:'Homogeneous products are distinguishable from each other.', ar:'المنتجات المتجانسة يمكن تمييزها عن بعضها البعض.', opts:TF_OPTS, ans:1 },
+      { id:'c5_tf_6', ch:5, num:6, type:'tf', q:"Price increases cause a decrease in a household's choice set.", ar:'تؤدي الزيادات في الأسعار إلى انخفاض مجموعة خيارات الأسرة.', opts:TF_OPTS, ans:0 },
+      { id:'c5_tf_7', ch:5, num:7, type:'tf', q:"Income increases cause an increase in a household's choice set.", ar:'تؤدي الزيادات في الدخل إلى زيادة مجموعة خيارات الأسرة.', opts:TF_OPTS, ans:0 },
+      { id:'c5_tf_8', ch:5, num:8, type:'tf', q:'Ignoring income effects, an increase in the wage rate will cause an increase in labor supply.', ar:'بتجاهل أثر الدخل، فإن زيادة معدل الأجور ستؤدي إلى زيادة عرض العمالة.', opts:TF_OPTS, ans:0 },
+      { id:'c5_tf_9', ch:5, num:9, type:'tf', q:'The law of diminishing marginal utility implies that as a household consumes more of a product, its total utility will increase by smaller amounts — assuming marginal utility remains positive.', ar:'يعني قانون تناقص المنفعة الحدية أنه كلما استهلكت الأسرة أكثر من منتج، تزداد منفعتها الكلية بمقادير أصغر (بافتراض بقاء المنفعة الحدية موجبة).', opts:TF_OPTS, ans:0 },
+      { id:'c5_tf_10', ch:5, num:10, type:'tf', q:'The law of diminishing marginal utility implies that total utility never reaches a maximum.', ar:'يعني قانون تناقص المنفعة الحدية أن المنفعة الكلية لا تصل أبداً إلى حد أقصى.', opts:TF_OPTS, ans:1 },
+      { id:'c5_tf_11', ch:5, num:11, type:'tf', q:'When consumers maximize utility, they are equating the ratio of marginal utility to price across all goods consumed.', ar:'عندما يعظم المستهلكون المنفعة، فإنهم يساوون نسبة المنفعة الحدية إلى السعر عبر جميع السلع المستهلكة.', opts:TF_OPTS, ans:0 },
+      { id:'c5_tf_12', ch:5, num:12, type:'tf', q:'A negative marginal utility implies negative total utility.', ar:'المنفعة الحدية السالبة تعني بالضرورة منفعة كلية سالبة.', opts:TF_OPTS, ans:1 },
+      { id:'c5_tf_13', ch:5, num:13, type:'tf', q:'If MUx/Px exceeds MUy/Py, then a household can increase its utility by spending more on X and less on Y.', ar:'إذا تجاوز MUx/Px قيمة MUy/Py، فيمكن للأسرة زيادة منفعتها بإنفاق المزيد على X وأقل على Y.', opts:TF_OPTS, ans:0 },
+      { id:'c5_tf_14', ch:5, num:14, type:'tf', q:'Assuming well-defined indifference curves, when marginal utility is zero, total utility is at a minimum.', ar:'عندما تكون المنفعة الحدية صفراً، تكون المنفعة الكلية عند الحد الأدنى.', opts:TF_OPTS, ans:1 },
+      { id:'c5_tf_15', ch:5, num:15, type:'tf', q:'The diamond/water paradox helps to illustrate the concept of marginal value.', ar:'تساعد مفارقة الماس والماء في توضيح مفهوم القيمة الحدية.', opts:TF_OPTS, ans:0 },
+
+      // ==================== CHAPTER 5: MULTIPLE CHOICE (80) ====================
+      { id:'c5_mcq_1', ch:5, num:1, type:'mcq', q:"Jane has $500 a week to spend on clothing and food. The price of clothing is $25 and the price of food is $10. The clothing and food pairs in Jane's choice set include _____ units of clothing and _____ units of food.", ar:'لدى جين 500$ أسبوعياً للملابس (25$) والطعام (10$). الخيار المتاح ضمن مجموعة اختيارها هو _____ ملابس و _____ طعام.', opts:['50; 50','20; 50','15; 25','8; 30'], ans:3, exp:'(8×25) + (30×10) = 200 + 300 = $500 ≤ $500' },
+      { id:'c5_mcq_2', ch:5, num:2, type:'mcq', q:'Jane has $500 a week to spend on clothing and food. The price of clothing is $25 and the price of food is $10. Jane spends her entire income when she purchases _____ units of clothing and _____ units of food.', ar:'لدى جين 500$ أسبوعياً (الملابس 25$، الطعام 10$). تنفق كامل دخلها عند شراء _____ ملابس و _____ طعام.', opts:['10; 10','25; 5','12; 20','16; 8'], ans:2, exp:'(12×25) + (20×10) = 300 + 200 = $500' },
+      { id:'c5_mcq_3', ch:5, num:3, type:'mcq', q:"Jane has $500 a week to spend on clothing (c) and food (f). The price of clothing is $25 and the price of food is $10. What is the equation for Jane's budget constraint?", ar:'ما هي معادلة قيد ميزانية جين (دخل 500$، ملابس 25$، طعام 10$)؟', opts:['Clothing + Food < $500','$25 × Clothing + $10 × Food ≥ $500','($25 × Clothing) / ($10 × Food) = $500','($25 × Clothing) + ($10 × Food) = $500'], ans:3 },
+      { id:'c5_mcq_4', ch:5, num:4, type:'mcq', fig:'ch5_fig1', q:"Refer to Figure 1. Assume Tom is on budget constraint AC and the price of a hamburger is $4.00. Tom's monthly income is", ar:'راجع الشكل 1. افترض أن توم على قيد الميزانية AC وسعر الهامبرغر 4.00$. الدخل الشهري لتوم هو', opts:['$20.','$60.','$80.','$100.'], ans:2, exp:'Income = 20 hamburgers × $4 = $80' },
+      { id:'c5_mcq_5', ch:5, num:5, type:'mcq', fig:'ch5_fig1', q:"Refer to Figure 1. Assume Tom is on budget constraint AC and the price of a hot dog is $2.00. Tom's monthly income is", ar:'راجع الشكل 1. افترض أن توم على قيد الميزانية AC وسعر الهوت دوج 2.00$. الدخل الشهري لتوم هو', opts:['$40.','$60.','$80.','$100.'], ans:2, exp:'Income = 40 hot dogs × $2 = $80' },
+      { id:'c5_mcq_6', ch:5, num:6, type:'mcq', fig:'ch5_fig1', q:'Refer to Figure 1. The slope of budget constraint AC is', ar:'راجع الشكل 1. ميل قيد الميزانية AC هو', opts:['-5.0.','-2.0.','-0.5.','indeterminate from this information because prices are not given.'], ans:1, exp:'Slope = -40 / 20 = -2.0' },
+      { id:'c5_mcq_7', ch:5, num:7, type:'mcq', fig:'ch5_fig1', q:"Refer to Figure 1. Assume Tom's budget constraint is AC. He does not spend his entire income at point", ar:'راجع الشكل 1. لا ينفق توم كامل دخله عند النقطة', opts:['A.','B.','D.','E.'], ans:3 },
+      { id:'c5_mcq_8', ch:5, num:8, type:'mcq', fig:'ch5_fig1', q:"Refer to Figure 1. Assume Tom's budget constraint is AC. Given his current monthly income he cannot purchase the bundle of goods at point", ar:'راجع الشكل 1. بالنظر لدخله الحالي لا يستطيع شراء حزمة السلع عند النقطة', opts:['A.','B.','E.','D.'], ans:3 },
+      { id:'c5_mcq_9', ch:5, num:9, type:'mcq', fig:'ch5_fig1', q:"Refer to Figure 1. Assume Tom's budget constraint is AC. At which point does Tom consume only hot dogs?", ar:'راجع الشكل 1. عند أي نقطة يستهلك توم الهوت دوج فقط؟', opts:['A.','B.','E.','D.'], ans:0 },
+      { id:'c5_mcq_10', ch:5, num:10, type:'mcq', fig:'ch5_fig1', q:'Refer to Figure 1. Along budget constraint AC, the opportunity cost of one hamburger', ar:'راجع الشكل 1. على طول قيد الميزانية AC، تكلفة الفرصة البديلة لهامبرغر واحد هي', opts:['is 1/4 of a hot dog.','is 1/2 of a hot dog.','is 2 hot dogs.','changes as you move down along the budget constraint.'], ans:2 },
+      { id:'c5_mcq_11', ch:5, num:11, type:'mcq', fig:'ch5_fig1', q:'Refer to Figure 1. Along budget constraint AC, the opportunity cost of one hot dog', ar:'راجع الشكل 1. على طول قيد الميزانية AC، تكلفة الفرصة البديلة لهوت دوج واحد هي', opts:['is 1/4 of a hamburger.','is 1/2 of a hamburger.','is 2 hamburgers.','changes as you move down along the budget constraint.'], ans:1 },
+      { id:'c5_mcq_12', ch:5, num:12, type:'mcq', fig:'ch5_fig1', q:"Refer to Figure 1. Tom's budget constraint is AC. His choice set includes all points", ar:'راجع الشكل 1. تتضمن مجموعة خيارات توم جميع النقاط', opts:['to the right of budget constraint AC.','bounded by the area OAC.','along budget constraint AC.','along the vertical and horizontal axes.'], ans:1 },
+      { id:'c5_mcq_13', ch:5, num:13, type:'mcq', fig:'ch5_fig1', q:"Refer to Figure 1. AC represents Tom's budget constraint. Point D then represents a point that is", ar:'راجع الشكل 1. النقطة D تمثل نقطة', opts:['an available option, as Tom is just spending all of his income.','available, but at which he does not spend all his income.','not available because it represents a combination of hamburgers and hot dogs that he cannot purchase with his income.','in his opportunity set but not on his budget constraint.'], ans:2 },
+      { id:'c5_mcq_14', ch:5, num:14, type:'mcq', fig:'ch5_fig2', q:"Refer to Figure 2. Assume Mr. Lingle is on budget constraint AC. If the price of a gardenburger is $6, Mr. Lingle's monthly income is", ar:'راجع الشكل 2. إذا كان سعر غاردن برغر 6$، فإن الدخل الشهري للسيد لينجل هو', opts:['$24.','$60.','$200.','$240.'], ans:3, exp:'40 × $6 = $240' },
+      { id:'c5_mcq_15', ch:5, num:15, type:'mcq', fig:'ch5_fig2', q:"Refer to Figure 2. Assume Mr. Lingle is on budget constraint AC. If the price of a beer is $5, Mr. Lingle's monthly income is", ar:'راجع الشكل 2. إذا كان سعر المشروب 5$، فإن الدخل الشهري للسيد لينجل هو', opts:['$40.','$80.','$100.','$200.'], ans:3, exp:'40 × $5 = $200' },
+      { id:'c5_mcq_16', ch:5, num:16, type:'mcq', fig:'ch5_fig2', q:'Refer to Figure 2. The slope of budget constraint AC is', ar:'راجع الشكل 2. ميل قيد الميزانية AC هو', opts:['-1/2','-1.','-2.','indeterminate from this information because prices are not given.'], ans:1, exp:'-40 / 40 = -1' },
+      { id:'c5_mcq_17', ch:5, num:17, type:'mcq', fig:'ch5_fig2', q:"Refer to Figure 2. Assume Mr. Lingle's budget constraint is AC. He will not spend his entire income at point", ar:'راجع الشكل 2. لن ينفق كامل دخله عند النقطة', opts:['A.','B.','D.','E.'], ans:3 },
+      { id:'c5_mcq_18', ch:5, num:18, type:'mcq', fig:'ch5_fig2', q:"Refer to Figure 2. Assume Mr. Lingle's budget is AC. Given his current monthly income he cannot purchase the quantities of the two goods at point", ar:'راجع الشكل 2. لا يستطيع شراء الكميات بدخله الحالي عند النقطة', opts:['A.','B.','D.','E.'], ans:2 },
+      { id:'c5_mcq_19', ch:5, num:19, type:'mcq', fig:'ch5_fig2', q:"Refer to Figure 2. Assume Mr. Lingle's budget is AC. At which point does Mr. Lingle spend exactly his income?", ar:'راجع الشكل 2. عند أي نقطة ينفق السيد لينجل دخله بالضبط؟', opts:['A.','D.','E.','The answer cannot be determined with the given information.'], ans:0 },
+      { id:'c5_mcq_20', ch:5, num:20, type:'mcq', fig:'ch5_fig2', q:'Refer to Figure 2. Along budget constraint AC, the opportunity cost of one gardenburger is', ar:'راجع الشكل 2. تكلفة الفرصة البديلة لغاردن برغر واحد هي', opts:['1/4 of a beer.','a beer.','2 beers.','changing as Mr. Lingle moves down his budget constraint.'], ans:1 },
+      { id:'c5_mcq_21', ch:5, num:21, type:'mcq', fig:'ch5_fig2', q:'Refer to Figure 2. Along budget constraint AC, the opportunity cost of one beer is', ar:'راجع الشكل 2. تكلفة الفرصة البديلة لمشروب واحد هي', opts:['1/4 of a gardenburger.','1 gardenburger.','2 gardenburgers.','changing as Mr. Lingle moves down his budget constraint.'], ans:1 },
+      { id:'c5_mcq_22', ch:5, num:22, type:'mcq', fig:'ch5_fig2', q:"Refer to Figure 2. Mr. Lingle's budget constraint is AC. His choice set is all points", ar:'راجع الشكل 2. مجموعة خياراته هي جميع النقاط', opts:['in the area bounded by OAC.','to the right of budget constraint AC.','along budget constraint AC.','along the vertical and horizontal axes.'], ans:0 },
+      { id:'c5_mcq_23', ch:5, num:23, type:'mcq', fig:'ch5_fig2', q:"Refer to Figure 2. Mr. Lingle's budget constraint is AC. Point E is", ar:'راجع الشكل 2. النقطة E هي', opts:['an available option and Mr. Lingle exactly spends all of his income.','an available option and Mr. Lingle does not spend all of his income.',"not in Mr. Lingle's opportunity set but is on his budget constraint.",'not available because it represents a combination of gardenburgers and beer that Mr. Lingle cannot purchase with his current income.'], ans:1 },
+      { id:'c5_mcq_24', ch:5, num:24, type:'mcq', fig:'ch5_fig2', q:"Refer to Figure 2. Mr. Lingle's budget constraint is AC. Point C is", ar:'راجع الشكل 2. النقطة C هي', opts:['an available option and Mr. Lingle exactly spends all of his income.','an available option and Mr. Lingle does not spend all of his income.',"not in Mr. Lingle's opportunity set but is on his budget constraint.",'not available because it represents a combination of gardenburgers and beer that Mr. Lingle cannot purchase with his current income.'], ans:0 },
+      { id:'c5_mcq_25', ch:5, num:25, type:'mcq', fig:'ch5_fig3', q:"Refer to Figure 3. Molly's budget constraint is AC. It would swivel to AD if the price of", ar:'راجع الشكل 3. قيد ميزانية مولي AC، وسيدور إلى AD إذا', opts:['cassette tapes increased.','cassette tapes decreased.','CDs increased.','CDs decreased.'], ans:1 },
+      { id:'c5_mcq_26', ch:5, num:26, type:'mcq', fig:'ch5_fig3', q:"Refer to Figure 3. Molly's budget constraint is AC. It would swivel to AB if the price of", ar:'راجع الشكل 3. قيد ميزانية مولي AC، وسيدور إلى AB إذا', opts:['cassette tapes increased.','cassette tapes decreased.','CDs increased.','CDs decreased.'], ans:0 },
+      { id:'c5_mcq_27', ch:5, num:27, type:'mcq', fig:'ch5_fig3', q:"Refer to Figure 3. Molly's budget constraint is AC. Molly can purchase", ar:'راجع الشكل 3. قيد ميزانية مولي AC، إذاً تستطيع مولي شراء', opts:['none of the points along AD.','all of the points along AB.','all of the points along BD.','None of the above.'], ans:1 },
+      { id:'c5_mcq_28', ch:5, num:28, type:'mcq', fig:'ch5_fig4', q:"Refer to Figure 4. Bill's budget constraint is AC. If the black bean price decreases, Bill's budget constraint will be", ar:'راجع الشكل 4. قيد ميزانية بيل AC. إذا انخفض سعر الفاصوليا السوداء يصبح قيد الميزانية', opts:['AO.','AB.','AC.','AD.'], ans:3 },
+      { id:'c5_mcq_29', ch:5, num:29, type:'mcq', fig:'ch5_fig4', q:"Refer to Figure 4. Bill's budget constraint is AC. If the bell peppers price increases, Bill's budget constraint will be", ar:'راجع الشكل 4. إذا ارتفع سعر الفلفل الحلو، فإن قيد ميزانية بيل سيكون', opts:['AB.','AC.','AD.','The budget constraint is not depicted on the diagram.'], ans:3 },
+      { id:'c5_mcq_30', ch:5, num:30, type:'mcq', fig:'ch5_fig4', q:"Refer to Figure 4. Bill's budget constraint is AC. His budget constraint would shift to AB if the price of", ar:'راجع الشكل 4. سيتحول قيد ميزانيته من AC إلى AB إذا', opts:['black beans increased.','black beans decreased.','bell peppers increased.','bell peppers decreased.'], ans:0 },
+      { id:'c5_mcq_31', ch:5, num:31, type:'mcq', fig:'ch5_fig5', q:"Refer to Figure 5. Molly's budget constraint is BD. If the price of CDs decreases, her new budget constraint becomes", ar:'راجع الشكل 5. قيد ميزانية مولي BD. إذا انخفض سعر الأقراص المدمجة يصبح القيد الجديد', opts:['AD.','AO.','CD.','EF.'], ans:2 },
+      { id:'c5_mcq_32', ch:5, num:32, type:'mcq', fig:'ch5_fig5', q:"Refer to Figure 5. Molly's budget constraint is BD. If the price of CDs increases, her new budget constraint becomes", ar:'راجع الشكل 5. قيد ميزانية مولي BD. إذا ارتفع سعر الأقراص المدمجة يصبح القيد الجديد', opts:['AD.','AO.','CD.','EF.'], ans:0 },
+      { id:'c5_mcq_33', ch:5, num:33, type:'mcq', fig:'ch5_fig5', q:"Refer to Figure 5. Molly's budget constraint is CD. If her income increases, her new budget constraint is", ar:'راجع الشكل 5. قيد ميزانية مولي CD. إذا زاد دخلها يصبح القيد الجديد', opts:['AD.','BD.','EF.','not shown on this graph.'], ans:2 },
+      { id:'c5_mcq_34', ch:5, num:34, type:'mcq', fig:'ch5_fig5', q:"Refer to Figure 5. Molly's budget constraint is EF. If her income decreases while the price of the goods are unchanged, her new budget constraint is", ar:'راجع الشكل 5. قيد ميزانية مولي EF. إذا انخفض دخلها مع ثبات الأسعار يصبح القيد الجديد', opts:['AD.','BD.','CD.','not shown on this graph.'], ans:2 },
+      { id:'c5_mcq_35', ch:5, num:35, type:'mcq', fig:'ch5_fig5', q:"Refer to Figure 5. Molly's budget constraint is EF. If her income decreases and the price of CDs increases, her new budget constraint is", ar:'راجع الشكل 5. قيد ميزانية مولي EF. إذا انخفض دخلها وارتفع سعر الأقراص المدمجة يصبح القيد الجديد', opts:['CD.','BD.','AD.','Both (B) or (C) are correct.'], ans:3 },
+      { id:'c5_mcq_36', ch:5, num:36, type:'mcq', fig:'ch5_fig5', q:"Refer to Figure 5. Molly's budget constraint is BD. Molly's income is $400, the price of a cassette tape is $15 and the price of a CD is $20. At point B the consumer is buying _____ cassette tapes and _____ CDs.", ar:'راجع الشكل 5. دخل مولي 400$، شريط الكاسيت 15$، القرص المدمج 20$. عند النقطة B تشتري _____ أشرطة و _____ أقراص.', opts:['0; 20','20; 0','20; 1','40; 30'], ans:0, exp:'At B (Y-intercept): 0 cassettes, $400/$20 = 20 CDs' },
+      { id:'c5_mcq_37', ch:5, num:37, type:'mcq', fig:'ch5_fig5', q:"Refer to Figure 5. Molly's budget constraint is BD. Molly's income is $375, the price of a cassette tape is $15 and the price of a CD is $25. At point D the consumer is buying _____ cassette tapes and _____ CDs.", ar:'راجع الشكل 5. دخل مولي 375$، شريط الكاسيت 15$، القرص المدمج 25$. عند النقطة D تشتري _____ أشرطة و _____ أقراص.', opts:['0; 15','25; 0','25; 15','50; 30'], ans:1, exp:'At D (X-intercept): $375/$15 = 25 cassettes, 0 CDs' },
+      { id:'c5_mcq_38', ch:5, num:38, type:'mcq', fig:'ch5_fig6', q:"Refer to Figure 6. Bill's budget constraint was originally CD. If his new budget constraint is EF, then his income", ar:'راجع الشكل 6. كان قيد ميزانية بيل CD وأصبح EF، إذاً دخله', opts:['increased.','decreased.','did not change but the price of black beans decreased.','did not change but the price of black beans increased.'], ans:0 },
+      { id:'c5_mcq_39', ch:5, num:39, type:'mcq', fig:'ch5_fig6', q:"Refer to Figure 6. Bill's budget constraint was originally AD. If his new budget constraint is EF, then his income", ar:'راجع الشكل 6. كان قيد الميزانية AD وأصبح EF، إذاً', opts:['increased.','decreased.','increased and the price of bell peppers decreased.','decreased and the price of bell peppers increased.'], ans:2 },
+      { id:'c5_mcq_40', ch:5, num:40, type:'mcq', fig:'ch5_fig6', q:"Refer to Figure 6. Bill's budget constraint is BD. If the price of bell peppers increases, Bill's new budget constraint is", ar:'راجع الشكل 6. قيد الميزانية BD. إذا ارتفع سعر الفلفل الحلو يصبح القيد الجديد', opts:['AD.','AO.','CD.','EF.'], ans:0 },
+      { id:'c5_mcq_41', ch:5, num:41, type:'mcq', fig:'ch5_fig6', q:"Refer to Figure 6. Bill's budget constraint is BD. Bill's income is $800, the price of a bell pepper is $1, and the price of a bag of black beans is $1. At point B Bill is buying _____ bell peppers and _____ bags of black beans.", ar:'راجع الشكل 6. الدخل 800$، الفلفل الحلو 1$، الفاصوليا السوداء 1$. عند B يشتري _____ فلفل حلو و _____ فاصوليا سوداء.', opts:['0; 800','800; 0','400; 400','600; 200'], ans:1 },
+      { id:'c5_mcq_42', ch:5, num:42, type:'mcq', q:'Marginal utility is the _____ satisfaction gained by consuming _____ of a good.', ar:'المنفعة الحدية هي الرضا _____ المكتسب من استهلاك _____ من السلعة.', opts:['total; all units','total; one more unit','additional; all units','additional; one more unit'], ans:3 },
+      { id:'c5_mcq_43', ch:5, num:43, type:'mcq', fig:'ch5_fig7', q:'Refer to Figure 7. The marginal utility of the first movie rental is', ar:'راجع الشكل 7. المنفعة الحدية لتأجير الفيلم الأول هي', opts:['0.','15.','25.','40.'], ans:1 },
+      { id:'c5_mcq_44', ch:5, num:44, type:'mcq', fig:'ch5_fig7', q:'Refer to Figure 7. The marginal utility of the fourth movie rental is', ar:'راجع الشكل 7. المنفعة الحدية لتأجير الفيلم الرابع هي', opts:['0.','3.','25.','28.'], ans:0, exp:'MU4 = 28 - 28 = 0' },
+      { id:'c5_mcq_45', ch:5, num:45, type:'mcq', fig:'ch5_fig7', q:'Refer to Figure 7. The total utility of the third movie is _____ and its marginal utility is _____.', ar:'راجع الشكل 7. المنفعة الكلية للفيلم الثالث هي _____ ومنفعته الحدية هي _____.', opts:['15; 0','25; 10','28; 3','28; 0'], ans:2, exp:'TU3 = 28, MU3 = 28 - 25 = 3' },
+      { id:'c5_mcq_46', ch:5, num:46, type:'mcq', fig:'ch5_fig8', q:'Refer to Figure 8. The marginal utility of the second video game rental is', ar:'راجع الشكل 8. المنفعة الحدية لتأجير لعبة الفيديو الثانية هي', opts:['8.','10.','25.','40.'], ans:0, exp:'MU2 = 18 - 10 = 8' },
+      { id:'c5_mcq_47', ch:5, num:47, type:'mcq', fig:'ch5_fig8', q:'Refer to Figure 8. The marginal utility of the fourth video game rental is', ar:'راجع الشكل 8. المنفعة الحدية لتأجير لعبة الفيديو الرابعة هي', opts:['0.','4.','8.','22.'], ans:0, exp:'MU4 = 22 - 22 = 0' },
+      { id:'c5_mcq_48', ch:5, num:48, type:'mcq', fig:'ch5_table1', q:'Refer to Table 1. The marginal utility of the second hamburger per day is', ar:'راجع الجدول 1. المنفعة الحدية للهامبرغر الثاني في اليوم هي', opts:['10.','15.','22.','52.'], ans:2, exp:'52 - 30 = 22' },
+      { id:'c5_mcq_49', ch:5, num:49, type:'mcq', fig:'ch5_table1', q:'Refer to Table 1. The marginal utility of the third hamburger per day is', ar:'راجع الجدول 1. المنفعة الحدية للهامبرغر الثالث في اليوم هي', opts:['5.','15.','22.','67.'], ans:1, exp:'67 - 52 = 15' },
+      { id:'c5_mcq_50', ch:5, num:50, type:'mcq', fig:'ch5_table1', q:'Refer to Table 1. The total utility of five hamburgers per day is', ar:'راجع الجدول 1. المنفعة الكلية لخمسة هامبرغر في اليوم هي', opts:['76.','80.','96.','indeterminate from this information.'], ans:1, exp:'76 + 4 = 80' },
+      { id:'c5_mcq_51', ch:5, num:51, type:'mcq', fig:'ch5_table1', q:'Refer to Table 1. The total utility of five sodas per day is', ar:'راجع الجدول 1. المنفعة الكلية لخمسة مشروبات غازية في اليوم هي', opts:['35.','64.','92.','indeterminate from this information.'], ans:1, exp:'57 + 7 = 64' },
+      { id:'c5_mcq_52', ch:5, num:52, type:'mcq', fig:'ch5_table1', q:"Refer to Table 1. If the price of a soda is $2, the price of a hamburger is $6, and George has $14 of income, George's utility maximizing combination of sodas and hamburgers per day is", ar:'راجع الجدول 1. سعر الصودا 2$، الهامبرغر 6$، ودخل جورج 14$. المزيج المعظم للمنفعة هو', opts:['1 soda and 2 hamburgers.','4 sodas and 1 hamburger.','3 sodas and 1.5 hamburgers.','indeterminate from this information.'], ans:1, exp:'At 4 sodas & 1 hamburger: MU/P(soda) = 10/2 = 5, MU/P(burger) = 30/6 = 5, and cost = 4(2)+1(6) = $14' },
+      { id:'c5_mcq_53', ch:5, num:53, type:'mcq', q:'Richard is consuming X and Y so that he is spending his entire income and MUx/Px = 6 and MUy/Py = 10. To maximize utility, he should', ar:'يستهلك ريتشارد X و Y وينفق كامل دخله بحيث MUx/Px=6 و MUy/Py=10. لتعظيم المنفعة يجب عليه', opts:['continue to consume the same amount of X and Y since he is already maximizing utility.','consume less of both X and Y.','consume more X and less Y.','consume less X and more Y.'], ans:3 },
+      { id:'c5_mcq_54', ch:5, num:54, type:'mcq', q:'Jon is consuming X and Y so that he is spending his entire income and MUx/Px = 8 and MUy/Py = 4. To maximize utility, he should consume', ar:'يستهلك جون X و Y وينفق كامل دخله بحيث MUx/Px=8 و MUy/Py=4. لتعظيم المنفعة يجب أن يستهلك', opts:['the same amount of X and Y since he is already maximizing utility.','less of both X and Y.','more X and less Y.','less X and more Y.'], ans:2 },
+      { id:'c5_mcq_55', ch:5, num:55, type:'mcq', q:'Jon is consuming X and Y so that he is spending his entire income and MUx/Px = 4 and MUy/Py = 4. To maximize utility, he should consume', ar:'يستهلك جون X و Y وينفق كامل دخله بحيث MUx/Px=4 و MUy/Py=4. لتعظيم المنفعة يجب أن يستهلك', opts:['the same amount of X and Y since he is already maximizing utility.','less of both X and Y.','more X and less Y.','less X and more Y.'], ans:0 },
+      { id:'c5_mcq_56', ch:5, num:56, type:'mcq', q:'If MUx/Px < MUy/Py, then', ar:'إذا كانت MUx/Px < MUy/Py، فإن', opts:['spending a dollar less on Y and a dollar more on X increases utility.','spending a dollar less on X and a dollar more on Y increases utility.','X is more expensive than Y.','Y is more expensive than X.'], ans:1 },
+      { id:'c5_mcq_57', ch:5, num:57, type:'mcq', q:'Sue is maximizing her utility. Her MUx/Px = 10 and MUy = 40. Then the price of Y must be', ar:'تعظم سو منفعتها حيث MUx/Px=10 و MUy=40. إذاً سعر Y يجب أن يكون', opts:['$1.','$4.','$10.','$40.'], ans:1, exp:'40 / Py = 10 → Py = $4' },
+      { id:'c5_mcq_58', ch:5, num:58, type:'mcq', q:"Ellen is spending her entire income on goods X and Y. Her marginal utility from the last units of X and Y that she consumes is 25. Ellen's utility is only maximized if", ar:'تنفق إلين كامل دخلها على X و Y، والمنفعة الحدية لآخر وحدة من كل منهما 25. تُعظم منفعتها فقط إذا', opts:['the prices of X and Y are the same.','the price of good X is twice that of good Y.','the price of good Y is twice that of good X.','We cannot determine whether Ellen is maximizing her utility.'], ans:0 },
+      { id:'c5_mcq_59', ch:5, num:59, type:'mcq', q:"Ellie is spending her entire income on goods X and Y. Her marginal utility from the last unit of X is 100 and the marginal utility from the last unit of Y that she consumes is 50. Ellie's utility is only maximized if", ar:'تنفق إيلي كامل دخلها على X و Y، والمنفعة الحدية لـ X هي 100 ولـ Y هي 50. تُعظم منفعتها فقط إذا', opts:['the prices of X and Y are the same.','the price of good X is twice that of good Y.','the price of good Y is twice that of good X.','We cannot determine whether Ellie is maximizing her utility.'], ans:1, exp:'100/Px = 50/Py → Px = 2Py' },
+      { id:'c5_mcq_60', ch:5, num:60, type:'mcq', fig:'ch5_fig9', q:'Refer to Figure 9. The current price of a turkey sandwich is $6. If Kyle is currently buying five turkey sandwiches a week, he _____ maximizing utility because the marginal utility _____ than its price.', ar:'راجع الشكل 9. سعر شطيرة الديك الرومي 6$. إذا اشترى كايل 5 شطائر أسبوعياً فهو _____ لأن المنفعة الحدية _____ من السعر.', opts:['is; from the fifth sandwich is greater','is; from the fifth sandwich is less','is not; gained from the fifth sandwich is less','is not; gained from the fifth sandwich is greater'], ans:3 },
+      { id:'c5_mcq_61', ch:5, num:61, type:'mcq', fig:'ch5_fig9', q:'Refer to Figure 9. The current price of a turkey sandwich is $6. If Kyle is currently buying nine turkey sandwiches a week, he _____ maximizing utility because the marginal utility _____ than its price.', ar:'راجع الشكل 9. سعر الشطيرة 6$. إذا اشترى كايل 9 شطائر أسبوعياً فهو _____ لأن المنفعة الحدية _____ من السعر.', opts:['is; from the ninth sandwich is greater','is; from the ninth sandwich is less','is not; gained from the ninth sandwich is less','is not; gained from the ninth sandwich is greater'], ans:2 },
+      { id:'c5_mcq_62', ch:5, num:62, type:'mcq', fig:'ch5_fig9', q:'Refer to Figure 9. Kyle would increase his consumption of turkey sandwiches from 7 to 9 per week if their price fell from $6 to $4. This illustrates the idea of', ar:'راجع الشكل 9. يزيد كايل استهلاكه من 7 إلى 9 عند انخفاض السعر من 6$ إلى 4$. هذا يوضح فكرة', opts:['consumer surplus.','the law of diminishing marginal utility.','cross-price elasticity of demand.','technical efficiency.'], ans:1 },
+      { id:'c5_mcq_63', ch:5, num:63, type:'mcq', q:'Total utility is', ar:'المنفعة الكلية هي', opts:['the total amount of satisfaction yielded by the consumption of a good or service.','the additional satisfaction gained by consuming one more unit of something.',"used to compare different people's likes and dislikes.",'relatively easy to measure.'], ans:0 },
+      { id:'c5_mcq_64', ch:5, num:64, type:'mcq', q:'The law of diminishing marginal utility refers to', ar:'يشير قانون تناقص المنفعة الحدية إلى', opts:["a consumer's decrease in total satisfaction as she consumes more units of a good.","a consumer's decrease in additional satisfaction as she consumes more and more units of a good.",'the idea that total utility is negative.','the idea that marginal utility is negative.'], ans:1 },
+      { id:'c5_mcq_65', ch:5, num:65, type:'mcq', q:'We can state the utility-maximizing rule in words in the following way: A person maximizes utility when she equalizes the _____ across products.', ar:'يُعظم الشخص المنفعة عندما يساوي _____ عبر المنتجات.', opts:['total utility','total utility per dollar spent','marginal utility','marginal utility per dollar spent'], ans:3 },
+      { id:'c5_mcq_66', ch:5, num:66, type:'mcq', q:'A utility-maximizing consumer buys so as to make _____ for all pairs of goods.', ar:'يشتري المستهلك المعظم للمنفعة بحيث يجعل _____ لجميع أزواج السلع.', opts:['Px(MUx) = Py(MUy)','TUx/Px = TUy/Py','MUx/MUy = Px/Py','MUx = MUy'], ans:2 },
+      { id:'c5_mcq_67', ch:5, num:67, type:'mcq', q:'The ratio of the marginal utility of coffee to the marginal utility of donuts is four for an individual maximizing utility. This implies that', ar:'نسبة المنفعة الحدية للقهوة إلى الدونات تساوي 4 لشخص يعظم منفعته. هذا يعني أن', opts:['a donut is four times more valuable than a cup of coffee.','the coffee to donuts price ratio is one to four.','the coffee to donuts price ratio is four to one.','this person always eats donuts with coffee.'], ans:2 },
+      { id:'c5_mcq_68', ch:5, num:68, type:'mcq', q:'The law of diminishing marginal utility implies that', ar:'يعني قانون تناقص المنفعة الحدية أن', opts:['demand curves always slope downward and to the right.','supply curves always slope upward and to the right.','a consumer will always buy positive amounts of all goods.','total utility will always increase by an increasing amount as consumption increases.'], ans:0 },
+      { id:'c5_mcq_69', ch:5, num:69, type:'mcq', q:'The diamond/water paradox states that things with the _____ value in use frequently have _____ value in exchange.', ar:'تنص مفارقة الماس والماء على أن الأشياء ذات _____ قيمة في الاستخدام غالباً ما تكون لها _____ قيمة في التبادل.', opts:['least; the least','least; little or no','greatest; little or no','greatest; the greatest'], ans:2 },
+      { id:'c5_mcq_70', ch:5, num:70, type:'mcq', q:'Assume leisure is a normal good. The substitution effect of a wage decrease implies a _____ demand for leisure and a _____ labor supply.', ar:'افترض أن وقت الفراغ سلعة عادية. أثر الإحلال لانخفاض الأجر يعني _____ طلباً على الفراغ و _____ عرضاً للعمالة.', opts:['lower; higher','higher; lower','higher; higher','lower; lower'], ans:1 },
+      { id:'c5_mcq_71', ch:5, num:71, type:'mcq', q:'If the substitution effect of a wage change outweighs the income effect of a wage change, the labor-supply curve is', ar:'إذا فاق أثر الإحلال لتغير الأجر أثر الدخل، فإن منحنى عرض العمالة يكون', opts:['upward sloping.','horizontal.','vertical.','backward bending.'], ans:0 },
+      { id:'c5_mcq_72', ch:5, num:72, type:'mcq', q:'Assume leisure is an inferior good instead of a normal good. The income effect of a wage increase will lead to a _____ demand for leisure and a _____ labor supply.', ar:'افترض أن الفراغ سلعة رديئة. أثر الدخل لزيادة الأجر سيؤدي إلى _____ طلب على الفراغ و _____ عرض للعمالة.', opts:['higher; higher','higher; lower','lower; higher','lower; lower'], ans:2 },
+      { id:'c5_mcq_73', ch:5, num:73, type:'mcq', q:'A consumer satisfies the condition _____ when her indifference curve is just tangent to her budget constraint.', ar:'يحقق المستهلك الشرط _____ عندما يكون منحنى السواء مماساً لقيد الميزانية.', opts:['MUx = MUy','TUx = TUy','MUx/Px = MUy/Py','TUx/Px = TUy/Py'], ans:2 },
+      { id:'c5_mcq_74', ch:5, num:74, type:'mcq', q:'An assumption underlying indifference curve analysis is that MUx/MUy _____ as more of X and less of Y is consumed.', ar:'الافتراض الأساسي في تحليل منحنى السواء هو أن MUx/MUy _____ كلما استهلكنا أكثر من X وأقل من Y.', opts:['Increases','Decreases','remains constant','always equals one'], ans:1 },
+      { id:'c5_mcq_75', ch:5, num:75, type:'mcq', fig:'ch5_fig10', q:"Refer to Figure 10. If Arthur moves from indifference curve 1 to indifference curve 2, then Arthur's", ar:'راجع الشكل 10. إذا انتقل آرثر من منحنى السواء 1 إلى منحنى السواء 2، فإن', opts:['marginal utility increases.','total utility increases.','total income decreases.','prices of the goods increase.'], ans:1 },
+      { id:'c5_mcq_76', ch:5, num:76, type:'mcq', fig:'ch5_fig11', q:'Refer to Figure 11. Assume Ellen has two products available, pizza and hamburgers. Ellen is always willing to trade one pizza for one hamburger regardless of how many pizzas and hamburgers she has. The curve in Panel _____ represents her indifference curve.', ar:'راجع الشكل 11. إلين مستعدة دائماً لمبادلة بيتزا واحدة بهامبرغر واحد بغض النظر عن الكمية. أي لوحة تمثل منحنى سواءها؟', opts:['A','B','C','D'], ans:0 },
+      { id:'c5_mcq_77', ch:5, num:77, type:'mcq', fig:'ch5_fig11', q:'Refer to Figure 11. Assume Ellen has two products available, pizza and hamburgers. Ellen must be compensated with more pizzas as she gives up more burgers. The curve in Panel _____ represents her indifference curve.', ar:'راجع الشكل 11. يجب تعويض إلين بمزيد من البيتزا كلما تخلت عن مزيد من البرغر. أي لوحة تمثل منحنى سواءها؟', opts:['A','B','C','D'], ans:1 },
+      { id:'c5_mcq_78', ch:5, num:78, type:'mcq', q:'As you move up an indifference curve, the absolute value of the slope', ar:'كلما تحركت لأعلى منحنى السواء، فإن القيمة المطلقة للميل', opts:['increases.','decreases.','remains constant.','initially increases and then decreases.'], ans:0 },
+      { id:'c5_mcq_79', ch:5, num:79, type:'mcq', fig:'ch5_fig12', q:'Refer to Figure 12. Jason maximizes utility at point', ar:'راجع الشكل 12. يعظم جيسون منفعته عند النقطة', opts:['A.','B.','C.','D.'], ans:0 },
+      { id:'c5_mcq_80', ch:5, num:80, type:'mcq', fig:'ch5_fig12', q:'Refer to Figure 12. The slope of the indifference curve is the ratio of the', ar:'راجع الشكل 12. ميل منحنى السواء هو نسبة', opts:['marginal utility of ice cream cones to the marginal utility of ice cream sandwiches.','marginal utility of ice cream sandwiches to the marginal utility of ice cream cones.','total utility of ice cream cones to the total utility of ice cream sandwiches.','total utility of ice cream sandwiches to the total utility of ice cream cones.'], ans:0 },
+    ];
+
+    const Q_BY_ID = {};
+    QUESTIONS.forEach(q => { Q_BY_ID[q.id] = q; });
+
+    // =========================================================================
+    // 3. STATE MANAGEMENT & LOCALSTORAGE
+    // =========================================================================
+    const STORAGE_KEYS = {
+      THEME: 'micro_uj_theme',
+      FONT: 'micro_uj_font',
+      AR: 'micro_uj_global_ar',
+      PRACTICE_ANS: 'micro_uj_practice_ans',
+      SEEN_FINAL: 'micro_uj_seen_final',
+      LAST_FINAL: 'micro_uj_last_final'
+    };
+
+    let state = {
+      activeTab: 'ch3',
+      theme: localStorage.getItem(STORAGE_KEYS.THEME) || 'light',
+      fontScale: parseFloat(localStorage.getItem(STORAGE_KEYS.FONT) || '1'),
+      globalAr: localStorage.getItem(STORAGE_KEYS.AR) !== 'false',
+      perCardAr: {}, // overrides per question id
+      practiceAnswers: JSON.parse(localStorage.getItem(STORAGE_KEYS.PRACTICE_ANS) || '{}'),
+      practiceFilter: 'all',
+      practiceShuffled: false,
+      practiceOrder: [],
+      practicePage: 1,
+      practiceShowAll: false,
+
+      // Final Simulator state
+      finalIds: [],
+      finalAnswers: {},
+      finalSubmitted: false,
+      finalMode: 'submit', // 'submit' | 'instant'
+      finalReviewFilter: 'all', // 'all' | 'wrong' | 'correct'
+      finalSeconds: 0,
+      finalTimerInterval: null,
+      seenFinalIds: JSON.parse(localStorage.getItem(STORAGE_KEYS.SEEN_FINAL) || '[]')
+    };
+
+    // =========================================================================
+    // 4. UTILITIES (Toast, Copy, Grade, Shuffle)
+    // =========================================================================
+    let toastTimeout = null;
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => box.classList.add('hidden'), 2800);
+    }
+
+    function copyToClipboard(text) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (ok) {
+          showToast('✅ تم نسخ أغلاطك للحافظة!');
+        } else {
+          showToast('⚠️ تعذر النسخ التلقائي، حاول مرة أخرى.');
+        }
+      } catch (e) {
+        showToast('⚠️ تعذر النسخ للحافظة.');
+      }
+    }
+
+    function getLetterGrade(pct) {
+      if (pct >= 95) return { grade: 'A+', color: 'text-emerald-600 dark:text-emerald-400' };
+      if (pct >= 90) return { grade: 'A', color: 'text-emerald-600 dark:text-emerald-400' };
+      if (pct >= 85) return { grade: 'B+', color: 'text-teal-600 dark:text-teal-400' };
+      if (pct >= 80) return { grade: 'B', color: 'text-teal-600 dark:text-teal-400' };
+      if (pct >= 75) return { grade: 'C+', color: 'text-blue-600 dark:text-blue-400' };
+      if (pct >= 70) return { grade: 'C', color: 'text-blue-600 dark:text-blue-400' };
+      if (pct >= 65) return { grade: 'D+', color: 'text-amber-600 dark:text-amber-400' };
+      if (pct >= 60) return { grade: 'D', color: 'text-amber-600 dark:text-amber-400' };
+      return { grade: 'F', color: 'text-rose-600 dark:text-rose-400' };
+    }
+
+    function shuffleArray(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function optLetter(idx, type) {
+      if (type === 'tf') return idx === 0 ? 'T' : 'F';
+      return ['A', 'B', 'C', 'D'][idx] || '';
+    }
+
+    // =========================================================================
+    // 5. THEME, FONT SCALE & TRANSLATION CONTROLS
+    // =========================================================================
+    function applyTheme() {
+      const html = document.documentElement;
+      const sun = document.getElementById('iconSun');
+      const moon = document.getElementById('iconMoon');
+      if (state.theme === 'dark') {
+        html.classList.add('dark');
+        html.classList.remove('light');
+        sun.classList.remove('hidden');
+        moon.classList.add('hidden');
+      } else {
+        html.classList.remove('dark');
+        html.classList.add('light');
+        sun.classList.add('hidden');
+        moon.classList.remove('hidden');
+      }
+      localStorage.setItem(STORAGE_KEYS.THEME, state.theme);
+    }
+
+    function toggleTheme() {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+    }
+
+    function applyFontScale() {
+      state.fontScale = Math.max(0.8, Math.min(1.4, Math.round(state.fontScale * 10) / 10));
+      document.documentElement.style.setProperty('--q-font-scale', state.fontScale);
+      localStorage.setItem(STORAGE_KEYS.FONT, String(state.fontScale));
+    }
+
+    function changeFontScale(delta) {
+      state.fontScale += delta;
+      applyFontScale();
+    }
+
+    function resetFontScale() {
+      state.fontScale = 1;
+      applyFontScale();
+    }
+
+    function updateGlobalArUI() {
+      const dot = document.getElementById('globalArDot');
+      const lbl = document.getElementById('globalArLabel');
+      if (state.globalAr) {
+        dot.className = 'w-2 h-2 rounded-full bg-teal-500';
+        lbl.textContent = 'الترجمة: مفعلة';
+      } else {
+        dot.className = 'w-2 h-2 rounded-full bg-slate-400';
+        lbl.textContent = 'الترجمة: مخفية';
+      }
+      localStorage.setItem(STORAGE_KEYS.AR, String(state.globalAr));
+    }
+
+    function toggleGlobalTranslation() {
+      state.globalAr = !state.globalAr;
+      state.perCardAr = {};
+      updateGlobalArUI();
+      if (state.activeTab === 'final') renderFinalQuestions();
+      else renderPracticeQuestions();
+    }
+
+    function toggleCardAr(qId) {
+      const current = state.perCardAr[qId] !== undefined ? state.perCardAr[qId] : state.globalAr;
+      state.perCardAr[qId] = !current;
+      const el = document.getElementById(`ar_${qId}`);
+      if (el) el.classList.toggle('hidden', !state.perCardAr[qId]);
+    }
+
+    // =========================================================================
+    // 6. NAVIGATION & PRACTICE SECTION
+    // =========================================================================
+    const SECTION_META = {
+      ch3: { title: 'الوحدة 3: تطبيقات العرض والطلب (Demand & Supply Applications)', sub: '55 سؤال (15 صح وخطأ + 40 اختيار متعدد)' },
+      ch4: { title: 'الوحدة 4: المرونة (Elasticity)', sub: '86 سؤال (17 صح وخطأ + 69 اختيار متعدد)' },
+      ch5: { title: 'الوحدة 5: سلوك المستهلك (Household Behavior & Consumer Choice)', sub: '95 سؤال (15 صح وخطأ + 80 اختيار متعدد)' },
+      all: { title: 'بنك الأسئلة الشامل (جميع الوحدات)', sub: '236 سؤال من الوحدات 3 و 4 و 5 مع إمكانية البحث والفلترة والخلط' }
+    };
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tab;
+        if (btn.dataset.tab === 'final') {
+          btn.className = isActive
+            ? 'tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap flex items-center gap-1.5 bg-gradient-to-l from-blue-600 to-teal-600 text-white shadow-sm'
+            : 'tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap flex items-center gap-1.5 bg-blue-50 dark:bg-blue-950/40 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 hover:bg-blue-100 dark:hover:bg-blue-900/50';
+        } else {
+          btn.className = isActive
+            ? 'tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-sm'
+            : 'tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700';
+        }
+      });
+
+      const practiceView = document.getElementById('practiceView');
+      const finalView = document.getElementById('finalView');
+
+      if (tab === 'final') {
+        practiceView.classList.add('hidden');
+        finalView.classList.remove('hidden');
+        if (state.finalIds.length === 0) initFinalExamOnLoad();
+        else renderFinalUI();
+      } else {
+        finalView.classList.add('hidden');
+        practiceView.classList.remove('hidden');
+        state.practiceShuffled = false;
+        state.practicePage = 1;
+        state.practiceFilter = 'all';
+        document.getElementById('practiceSearch').value = '';
+        const chFilter = document.getElementById('allChapterFilter');
+        chFilter.value = 'all';
+        chFilter.classList.toggle('hidden', tab !== 'all');
+        document.getElementById('sectionTitle').textContent = SECTION_META[tab].title;
+        document.getElementById('sectionSubtitle').textContent = SECTION_META[tab].sub;
+        updatePracticeShuffleBtn();
+        updatePracticeFilterPills();
+        updatePracticeShowAllBtns();
+        renderPracticeQuestions();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function getBasePracticeQuestions() {
+      if (state.activeTab === 'ch3') return QUESTIONS.filter(q => q.ch === 3);
+      if (state.activeTab === 'ch4') return QUESTIONS.filter(q => q.ch === 4);
+      if (state.activeTab === 'ch5') return QUESTIONS.filter(q => q.ch === 5);
+      return [...QUESTIONS];
+    }
+
+    function getFilteredPracticeQuestions() {
+      let list = state.practiceShuffled && state.practiceOrder.length
+        ? state.practiceOrder.map(id => Q_BY_ID[id]).filter(Boolean)
+        : getBasePracticeQuestions();
+
+      if (state.activeTab === 'all') {
+        const chVal = document.getElementById('allChapterFilter').value;
+        if (chVal !== 'all') list = list.filter(q => String(q.ch) === chVal);
+      }
+
+      if (state.practiceFilter === 'tf') list = list.filter(q => q.type === 'tf');
+      else if (state.practiceFilter === 'mcq') list = list.filter(q => q.type === 'mcq');
+      else if (state.practiceFilter === 'unanswered') list = list.filter(q => state.practiceAnswers[q.id] === undefined);
+      else if (state.practiceFilter === 'wrong') list = list.filter(q => state.practiceAnswers[q.id] !== undefined && state.practiceAnswers[q.id] !== q.ans);
+
+      const query = document.getElementById('practiceSearch').value.trim().toLowerCase();
+      if (query) {
+        list = list.filter(q =>
+          q.q.toLowerCase().includes(query) ||
+          q.ar.toLowerCase().includes(query) ||
+          q.opts.some(o => o.toLowerCase().includes(query))
+        );
+      }
+      return list;
+    }
+
+    function setPracticeFilter(f) {
+      state.practiceFilter = f;
+      state.practicePage = 1;
+      updatePracticeFilterPills();
+      renderPracticeQuestions();
+    }
+
+    function onPracticeFilterChange() {
+      state.practicePage = 1;
+      renderPracticeQuestions();
+    }
+
+    function updatePracticeFilterPills() {
+      document.querySelectorAll('#practiceFilterPills .filter-pill').forEach(btn => {
+        const active = btn.dataset.filter === state.practiceFilter;
+        btn.className = active
+          ? 'filter-pill px-3 py-1.5 rounded-lg text-xs font-bold transition bg-blue-600 text-white shadow-sm'
+          : 'filter-pill px-3 py-1.5 rounded-lg text-xs font-bold transition bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700';
+      });
+    }
+
+    function setPracticeShowAll(val) {
+      state.practiceShowAll = val;
+      state.practicePage = 1;
+      updatePracticeShowAllBtns();
+      renderPracticeQuestions();
+    }
+
+    function updatePracticeShowAllBtns() {
+      const bPaged = document.getElementById('btnShowPaged');
+      const bAll = document.getElementById('btnShowAll');
+      const activeCls = 'px-2.5 py-1 rounded-lg font-bold transition bg-slate-800 dark:bg-slate-200 text-white dark:text-slate-900';
+      const idleCls = 'px-2.5 py-1 rounded-lg font-bold transition bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+      bPaged.className = !state.practiceShowAll ? activeCls : idleCls;
+      bAll.className = state.practiceShowAll ? activeCls : idleCls;
+    }
+
+    function togglePracticeShuffle() {
+      state.practiceShuffled = !state.practiceShuffled;
+      if (state.practiceShuffled) {
+        state.practiceOrder = shuffleArray(getBasePracticeQuestions().map(q => q.id));
+      } else {
+        state.practiceOrder = [];
+      }
+      state.practicePage = 1;
+      updatePracticeShuffleBtn();
+      renderPracticeQuestions();
+    }
+
+    function updatePracticeShuffleBtn() {
+      const btn = document.getElementById('btnPracticeShuffle');
+      btn.textContent = state.practiceShuffled ? '↩️ الترتيب الأصلي' : '🔀 خلط الأسئلة';
+    }
+
+    function updatePracticeStats() {
+      const base = getBasePracticeQuestions();
+      let answered = 0, correct = 0;
+      base.forEach(q => {
+        if (state.practiceAnswers[q.id] !== undefined) {
+          answered++;
+          if (state.practiceAnswers[q.id] === q.ans) correct++;
+        }
+      });
+      const pct = base.length ? Math.round((answered / base.length) * 100) : 0;
+      const acc = answered ? Math.round((correct / answered) * 100) : 0;
+      document.getElementById('practiceProgressText').textContent = `تم حل ${answered} من ${base.length} (${pct}%)`;
+      document.getElementById('practiceAccuracyText').textContent = `الإجابات الصحيحة: ${correct} • الدقة: ${acc}%`;
+      document.getElementById('practiceProgressBar').style.width = `${pct}%`;
+    }
+
+    function renderQuestionCard(q, indexLabel, userAns, isGraded, onAnswerFnName) {
+      const showAr = state.perCardAr[q.id] !== undefined ? state.perCardAr[q.id] : state.globalAr;
+      const isAnswered = userAns !== undefined;
+      const isCorrect = isAnswered && userAns === q.ans;
+
+      let statusBadge = '';
+      if (isGraded && isAnswered) {
+        statusBadge = isCorrect
+          ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300">✓ صحيح</span>`
+          : `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300">✕ خطأ</span>`;
+      } else if (isGraded && !isAnswered) {
+        statusBadge = `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300">لم يُحل</span>`;
+      }
+
+      const optsHtml = q.opts.map((opt, idx) => {
+        let cls = 'border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-800/60 hover:border-blue-400 dark:hover:border-blue-500 text-slate-800 dark:text-slate-100';
+        let badgeCls = 'bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-200 border border-slate-200 dark:border-slate-600';
+
+        if (isGraded) {
+          if (idx === q.ans) {
+            cls = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-100 ring-1 ring-emerald-500/40';
+            badgeCls = 'bg-emerald-600 text-white border-emerald-600';
+          } else if (isAnswered && idx === userAns && userAns !== q.ans) {
+            cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-100 ring-1 ring-rose-500/40';
+            badgeCls = 'bg-rose-600 text-white border-rose-600';
+          }
+        } else if (isAnswered && idx === userAns) {
+          cls = 'border-blue-600 bg-blue-50 dark:bg-blue-950/40 text-blue-900 dark:text-blue-100 ring-1 ring-blue-500/40';
+          badgeCls = 'bg-blue-600 text-white border-blue-600';
+        }
+
+        return `
+          <button onclick="${onAnswerFnName}('${q.id}', ${idx})" class="w-full p-3 rounded-xl border text-left transition flex items-start gap-3 en-text ${cls}">
+            <span class="w-6 h-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 ${badgeCls}">${optLetter(idx, q.type)}</span>
+            <span class="q-scale-opt font-medium flex-1">${opt}</span>
+          </button>`;
+      }).join('');
+
+      const expHtml = (isGraded && q.exp) ? `
+        <div class="mt-3 p-3 rounded-xl bg-blue-50/80 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-800/70 text-xs sm:text-sm text-blue-900 dark:text-blue-200">
+          <span class="font-bold">💡 الشرح: </span>
+          <span class="en-text inline-block">${q.exp}</span>
+        </div>` : '';
+
+      return `
+        <article id="card_${q.id}" class="bg-white dark:bg-[#1E293B] rounded-2xl border border-slate-200 dark:border-slate-700 p-4 sm:p-5 shadow-sm transition">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">${indexLabel}</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-blue-50 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300">Ch ${q.ch}</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">${q.type === 'tf' ? 'T/F' : 'MCQ'}</span>
+              ${statusBadge}
+            </div>
+            <button onclick="toggleCardAr('${q.id}')" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition">
+              ترجمة
+            </button>
+          </div>
+
+          <p class="en-text q-scale-text font-semibold text-slate-900 dark:text-white">${q.q}</p>
+          <p id="ar_${q.id}" class="${showAr ? '' : 'hidden'} q-scale-ar text-slate-600 dark:text-slate-300 mt-2 bg-slate-50 dark:bg-slate-800/60 px-3 py-2 rounded-xl border border-slate-100 dark:border-slate-700/60">${q.ar}</p>
+
+          ${q.fig ? renderFigure(q.fig) : ''}
+
+          <div class="mt-3.5 grid grid-cols-1 ${q.type === 'tf' ? 'sm:grid-cols-2' : ''} gap-2.5">
+            ${optsHtml}
+          </div>
+          ${expHtml}
+        </article>`;
+    }
+
+    function renderPracticeQuestions() {
+      updatePracticeStats();
+      const filtered = getFilteredPracticeQuestions();
+      const container = document.getElementById('practiceQuestionsContainer');
+      const pagBox = document.getElementById('practicePagination');
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white dark:bg-[#1E293B] rounded-2xl border border-slate-200 dark:border-slate-700 p-10 text-center">
+            <p class="text-base font-bold text-slate-700 dark:text-slate-200">لا توجد أسئلة مطابقة للفلتر الحالي</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">جرّب تغيير الفلتر أو مسح كلمة البحث.</p>
+          </div>`;
+        pagBox.classList.add('hidden');
+        return;
+      }
+
+      const pageSize = 20;
+      const totalPages = Math.ceil(filtered.length / pageSize);
+      if (state.practicePage > totalPages) state.practicePage = totalPages;
+
+      const itemsToShow = state.practiceShowAll
+        ? filtered
+        : filtered.slice((state.practicePage - 1) * pageSize, state.practicePage * pageSize);
+
+      const startIdx = state.practiceShowAll ? 0 : (state.practicePage - 1) * pageSize;
+
+      container.innerHTML = itemsToShow.map((q, i) => {
+        const ans = state.practiceAnswers[q.id];
+        const isGraded = ans !== undefined;
+        const lbl = `#${startIdx + i + 1}`;
+        return renderQuestionCard(q, lbl, ans, isGraded, 'answerPractice');
+      }).join('');
+
+      if (!state.practiceShowAll && totalPages > 1) {
+        pagBox.classList.remove('hidden');
+        pagBox.innerHTML = `
+          <button onclick="changePracticePage(${state.practicePage - 1})" ${state.practicePage === 1 ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white dark:bg-[#1E293B] border border-slate-200 dark:border-slate-700 disabled:opacity-40 hover:bg-slate-50 dark:hover:bg-slate-800">السابق</button>
+          <span class="text-xs font-bold text-slate-600 dark:text-slate-300 px-2">صفحة ${state.practicePage} من ${totalPages}</span>
+          <button onclick="changePracticePage(${state.practicePage + 1})" ${state.practicePage === totalPages ? 'disabled' : ''} class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white dark:bg-[#1E293B] border border-slate-200 dark:border-slate-700 disabled:opacity-40 hover:bg-slate-50 dark:hover:bg-slate-800">التالي</button>
+        `;
+      } else {
+        pagBox.classList.add('hidden');
+      }
+    }
+
+    function changePracticePage(p) {
+      state.practicePage = p;
+      renderPracticeQuestions();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function answerPractice(qId, optIdx) {
+      state.practiceAnswers[qId] = optIdx;
+      localStorage.setItem(STORAGE_KEYS.PRACTICE_ANS, JSON.stringify(state.practiceAnswers));
+      renderPracticeQuestions();
+    }
+
+    function copyPracticeMistakes() {
+      const base = getBasePracticeQuestions();
+      const mistakes = base.filter(q => state.practiceAnswers[q.id] !== undefined && state.practiceAnswers[q.id] !== q.ans);
+      if (mistakes.length === 0) {
+        showToast('🎉 لا توجد أغلاط مسجلة في هذا القسم!');
+        return;
+      }
+      const lines = [`=== أغلاطي في ${SECTION_META[state.activeTab].title} (${mistakes.length} سؤال) ===\n`];
+      mistakes.forEach((q, idx) => {
+        const uIdx = state.practiceAnswers[q.id];
+        lines.push(`${idx + 1}. [Ch ${q.ch} - ${q.type.toUpperCase()}] ${q.q}`);
+        lines.push(`   إجابتي: (${optLetter(uIdx, q.type)}) ${q.opts[uIdx]}`);
+        lines.push(`   الإجابة الصحيحة: (${optLetter(q.ans, q.type)}) ${q.opts[q.ans]}`);
+        if (q.exp) lines.push(`   الشرح: ${q.exp}`);
+        lines.push('');
+      });
+      copyToClipboard(lines.join('\n'));
+    }
+
+    // Score Modal
+    function openScoreModal() {
+      const base = getBasePracticeQuestions();
+      let answered = 0, correct = 0, wrong = 0;
+      const byCh = { 3: { t: 0, c: 0, a: 0 }, 4: { t: 0, c: 0, a: 0 }, 5: { t: 0, c: 0, a: 0 } };
+
+      base.forEach(q => {
+        byCh[q.ch].t++;
+        const u = state.practiceAnswers[q.id];
+        if (u !== undefined) {
+          answered++;
+          byCh[q.ch].a++;
+          if (u === q.ans) { correct++; byCh[q.ch].c++; }
+          else wrong++;
+        }
+      });
+
+      const pct = answered ? Math.round((correct / answered) * 100) : 0;
+      const g = getLetterGrade(pct);
+
+      const chRows = [3, 4, 5].filter(c => byCh[c].t > 0).map(c => {
+        const chAcc = byCh[c].a ? Math.round((byCh[c].c / byCh[c].a) * 100) : 0;
+        return `
+          <div class="flex items-center justify-between text-xs sm:text-sm py-1.5 border-b border-slate-100 dark:border-slate-700/60 last:border-0">
+            <span class="font-bold">الوحدة ${c}</span>
+            <span class="text-slate-600 dark:text-slate-300">محلول: ${byCh[c].a}/${byCh[c].t} • صحيح: ${byCh[c].c} (${chAcc}%)</span>
+          </div>`;
+      }).join('');
+
+      document.getElementById('scoreModalBody').innerHTML = `
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+            <div class="text-xs text-slate-500 dark:text-slate-400">تم الحل</div>
+            <div class="text-lg font-extrabold mt-0.5">${answered} / ${base.length}</div>
+          </div>
+          <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800">
+            <div class="text-xs text-emerald-700 dark:text-emerald-300">صحيح</div>
+            <div class="text-lg font-extrabold text-emerald-700 dark:text-emerald-300 mt-0.5">${correct}</div>
+          </div>
+          <div class="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800">
+            <div class="text-xs text-rose-700 dark:text-rose-300">خطأ</div>
+            <div class="text-lg font-extrabold text-rose-700 dark:text-rose-300 mt-0.5">${wrong}</div>
+          </div>
+          <div class="p-3 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800">
+            <div class="text-xs text-blue-700 dark:text-blue-300">التقدير</div>
+            <div class="text-lg font-extrabold ${g.color} mt-0.5">${pct}% (${g.grade})</div>
+          </div>
+        </div>
+        <div class="bg-slate-50 dark:bg-slate-800/60 rounded-xl p-3 border border-slate-200 dark:border-slate-700">
+          <div class="text-xs font-bold text-slate-500 dark:text-slate-400 mb-2">تفصيل الأداء حسب الوحدة:</div>
+          ${chRows}
+        </div>
+      `;
+      document.getElementById('scoreModal').classList.remove('hidden');
+    }
+
+    function closeScoreModal() {
+      document.getElementById('scoreModal').classList.add('hidden');
+    }
+
+    // Confirm Modal
+    let confirmCallback = null;
+    function openConfirmModal(title, msg, onYes) {
+      document.getElementById('confirmModalTitle').textContent = title;
+      document.getElementById('confirmModalMsg').textContent = msg;
+      confirmCallback = onYes;
+      document.getElementById('confirmModal').classList.remove('hidden');
+    }
+    function closeConfirmModal() {
+      document.getElementById('confirmModal').classList.add('hidden');
+      confirmCallback = null;
+    }
+    document.getElementById('confirmModalYes').onclick = () => {
+      if (confirmCallback) confirmCallback();
+      closeConfirmModal();
+    };
+
+    function confirmResetPractice() {
+      openConfirmModal(
+        'إعادة تعيين الإجابات',
+        'هل أنت متأكد من مسح جميع إجاباتك في هذا القسم والبدء من جديد؟',
+        () => {
+          const base = getBasePracticeQuestions();
+          base.forEach(q => { delete state.practiceAnswers[q.id]; });
+          localStorage.setItem(STORAGE_KEYS.PRACTICE_ANS, JSON.stringify(state.practiceAnswers));
+          renderPracticeQuestions();
+          showToast('🔄 تم إعادة تعيين القسم بنجاح.');
+        }
+      );
+    }
+
+    // =========================================================================
+    // 7. FINAL EXAM SIMULATOR (40 QUESTIONS, SMART NON-REPEATING SHUFFLE)
+    // =========================================================================
+    function pickSmartQuestionsForChapter(chNum, count, seenSet) {
+      const allCh = QUESTIONS.filter(q => q.ch === chNum);
+      const unseen = shuffleArray(allCh.filter(q => !seenSet.has(q.id)));
+      const seen = shuffleArray(allCh.filter(q => seenSet.has(q.id)));
+      const picked = [...unseen.slice(0, count)];
+      if (picked.length < count) {
+        picked.push(...seen.slice(0, count - picked.length));
+      }
+      return picked;
+    }
+
+    function generateFreshFinalSet() {
+      let seenSet = new Set(state.seenFinalIds);
+      if (seenSet.size >= QUESTIONS.length - 10) {
+        seenSet = new Set();
+      }
+      // Proportional mix: 9 from Ch3, 15 from Ch4, 16 from Ch5 = 40
+      const p3 = pickSmartQuestionsForChapter(3, 9, seenSet);
+      const p4 = pickSmartQuestionsForChapter(4, 15, seenSet);
+      const p5 = pickSmartQuestionsForChapter(5, 16, seenSet);
+      const combined = shuffleArray([...p3, ...p4, ...p5]).map(q => q.id);
+
+      combined.forEach(id => seenSet.add(id));
+      state.seenFinalIds = Array.from(seenSet);
+      localStorage.setItem(STORAGE_KEYS.SEEN_FINAL, JSON.stringify(state.seenFinalIds));
+      localStorage.setItem(STORAGE_KEYS.LAST_FINAL, JSON.stringify(combined));
+      return combined;
+    }
+
+    function initFinalExamOnLoad() {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEYS.LAST_FINAL) || 'null');
+      if (Array.isArray(saved) && saved.length === 40 && saved.every(id => Q_BY_ID[id])) {
+        state.finalIds = saved;
+      } else {
+        state.finalIds = generateFreshFinalSet();
+      }
+      resetFinalSession(false);
+    }
+
+    function startNewFinalExam() {
+      state.finalIds = generateFreshFinalSet();
+      resetFinalSession(true);
+      showToast('🔀 تم جلب 40 سؤالاً جديداً من بنك الأسئلة!');
+    }
+
+    function retrySameFinalExam() {
+      if (state.finalIds.length !== 40) {
+        state.finalIds = generateFreshFinalSet();
+      }
+      resetFinalSession(true);
+      showToast('🔁 تم إعادة نفس الـ 40 سؤالاً للمحاولة مرة أخرى!');
+    }
+
+    function resetFinalSession(scrollTop) {
+      state.finalAnswers = {};
+      state.finalSubmitted = false;
+      state.finalReviewFilter = 'all';
+      state.finalSeconds = 0;
+      clearInterval(state.finalTimerInterval);
+      state.finalTimerInterval = setInterval(() => {
+        if (!state.finalSubmitted && state.activeTab === 'final') {
+          state.finalSeconds++;
+          const tEl = document.getElementById('finalTimer');
+          if (tEl) tEl.textContent = formatTime(state.finalSeconds);
+        }
+      }, 1000);
+      document.getElementById('finalTimer').textContent = '00:00';
+      renderFinalUI();
+      if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setFinalMode(mode) {
+      state.finalMode = mode;
+      renderFinalUI();
+    }
+
+    function answerFinal(qId, optIdx) {
+      if (state.finalSubmitted) return;
+      state.finalAnswers[qId] = optIdx;
+      renderFinalUI();
+    }
+
+    function submitFinalExam() {
+      state.finalSubmitted = true;
+      clearInterval(state.finalTimerInterval);
+      state.finalReviewFilter = 'all';
+      renderFinalUI();
+      document.getElementById('finalResultsCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function setFinalReviewFilter(f) {
+      state.finalReviewFilter = f;
+      renderFinalQuestions();
+      renderFinalResultsCard();
+    }
+
+    function copyFinalMistakes() {
+      const mistakes = state.finalIds
+        .map(id => Q_BY_ID[id])
+        .filter(q => state.finalAnswers[q.id] !== q.ans);
+
+      if (mistakes.length === 0) {
+        showToast('🎉 ممتاز! لا توجد أغلاط في هذا الاختبار!');
+        return;
+      }
+      const lines = [`=== أغلاطي في محاكي الفاينل (${mistakes.length} سؤال) ===\n`];
+      mistakes.forEach((q, idx) => {
+        const uIdx = state.finalAnswers[q.id];
+        const uText = uIdx !== undefined ? `(${optLetter(uIdx, q.type)}) ${q.opts[uIdx]}` : 'لم تتم الإجابة';
+        lines.push(`${idx + 1}. [Ch ${q.ch} - ${q.type.toUpperCase()}] ${q.q}`);
+        lines.push(`   إجابتي: ${uText}`);
+        lines.push(`   الإجابة الصحيحة: (${optLetter(q.ans, q.type)}) ${q.opts[q.ans]}`);
+        if (q.exp) lines.push(`   الشرح: ${q.exp}`);
+        lines.push('');
+      });
+      copyToClipboard(lines.join('\n'));
+    }
+
+    function renderFinalUI() {
+      // Update seen badge
+      document.getElementById('finalSeenBadge').textContent = `تمت تغطية ${state.seenFinalIds.length} من ${QUESTIONS.length} سؤال`;
+
+      // Mode buttons
+      const bSub = document.getElementById('btnModeSubmit');
+      const bIns = document.getElementById('btnModeInstant');
+      const act = 'px-3 py-1.5 rounded-lg text-xs font-bold transition bg-white dark:bg-slate-700 text-blue-600 dark:text-blue-300 shadow-sm';
+      const idl = 'px-3 py-1.5 rounded-lg text-xs font-bold transition text-slate-600 dark:text-slate-400';
+      bSub.className = state.finalMode === 'submit' ? act : idl;
+      bIns.className = state.finalMode === 'instant' ? act : idl;
+
+      // Progress
+      const answeredCount = Object.keys(state.finalAnswers).length;
+      document.getElementById('finalProgressCount').textContent = `${answeredCount} / 40`;
+      document.getElementById('finalProgressBar').style.width = `${(answeredCount / 40) * 100}%`;
+
+      // Submit buttons visibility
+      document.getElementById('btnSubmitFinalTop').classList.toggle('hidden', state.finalSubmitted);
+      document.getElementById('finalBottomSubmitWrap').classList.toggle('hidden', state.finalSubmitted);
+
+      // Question Map (1-40)
+      const mapEl = document.getElementById('finalQuestionMap');
+      mapEl.innerHTML = state.finalIds.map((id, i) => {
+        const q = Q_BY_ID[id];
+        const u = state.finalAnswers[id];
+        let cls = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700';
+        const showGrade = state.finalSubmitted || (state.finalMode === 'instant' && u !== undefined);
+        if (showGrade) {
+          if (u === q.ans) cls = 'bg-emerald-500 text-white border-emerald-600';
+          else if (u !== undefined) cls = 'bg-rose-500 text-white border-rose-600';
+          else cls = 'bg-amber-400 text-slate-900 border-amber-500';
+        } else if (u !== undefined) {
+          cls = 'bg-blue-600 text-white border-blue-700';
+        }
+        return `<button onclick="jumpToFinalQ('${id}')" class="h-7 rounded-lg text-[11px] font-bold border transition hover:scale-105 ${cls}">${i + 1}</button>`;
+      }).join('');
+
+      renderFinalResultsCard();
+      renderFinalQuestions();
+    }
+
+    function jumpToFinalQ(qId) {
+      const el = document.getElementById(`card_${qId}`);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function renderFinalResultsCard() {
+      const card = document.getElementById('finalResultsCard');
+      if (!state.finalSubmitted) {
+        card.classList.add('hidden');
+        return;
+      }
+      card.classList.remove('hidden');
+
+      let correct = 0, wrong = 0;
+      const byCh = { 3: { t: 0, c: 0 }, 4: { t: 0, c: 0 }, 5: { t: 0, c: 0 } };
+      state.finalIds.forEach(id => {
+        const q = Q_BY_ID[id];
+        byCh[q.ch].t++;
+        if (state.finalAnswers[id] === q.ans) {
+          correct++;
+          byCh[q.ch].c++;
+        } else {
+          wrong++;
+        }
+      });
+
+      const pct = Math.round((correct / 40) * 100);
+      const g = getLetterGrade(pct);
+
+      const fBtn = (key, label) => {
+        const act = state.finalReviewFilter === key;
+        return `<button onclick="setFinalReviewFilter('${key}')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${act ? 'bg-blue-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">${label}</button>`;
+      };
+
+      card.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-700 pb-4">
+          <div>
+            <span class="text-xs font-bold text-blue-600 dark:text-blue-400">نتيجة محاكي الفاينل</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold mt-1">
+              ${correct} / 40 <span class="text-lg ${g.color}">(${pct}% • ${g.grade})</span>
+            </h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">الوقت المستغرق: <span class="en-text font-bold">${formatTime(state.finalSeconds)}</span> • الأغلاط / غير المحلول: ${wrong}</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="retrySameFinalExam()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-600 transition">🔁 إعادة نفس الـ 40 سؤال</button>
+            <button onclick="startNewFinalExam()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white transition">🔀 خلط وجلب 40 سؤال جديد</button>
+            <button onclick="copyFinalMistakes()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-700 text-white transition">📋 نسخ أغلاطي</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          ${[3, 4, 5].map(c => {
+            const p = byCh[c].t ? Math.round((byCh[c].c / byCh[c].t) * 100) : 0;
+            return `
+              <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 flex items-center justify-between">
+                <span class="text-xs font-bold">الوحدة ${c}</span>
+                <span class="text-xs font-extrabold text-blue-600 dark:text-blue-400">${byCh[c].c} / ${byCh[c].t} (${p}%)</span>
+              </div>`;
+          }).join('')}
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 pt-1">
+          <span class="text-xs font-bold text-slate-500 dark:text-slate-400">مراجعة الأسئلة:</span>
+          ${fBtn('all', 'كل الأسئلة (40)')}
+          ${fBtn('wrong', `أغلاطي فقط (${wrong})`)}
+          ${fBtn('correct', `إجاباتي الصحيحة (${correct})`)}
+        </div>
+      `;
+    }
+
+    function renderFinalQuestions() {
+      const container = document.getElementById('finalQuestionsContainer');
+      const list = state.finalIds.map((id, idx) => ({ q: Q_BY_ID[id], idx })).filter(({ q }) => {
+        if (!state.finalSubmitted) return true;
+        const u = state.finalAnswers[q.id];
+        if (state.finalReviewFilter === 'wrong') return u !== q.ans;
+        if (state.finalReviewFilter === 'correct') return u === q.ans;
+        return true;
+      });
+
+      if (list.length === 0) {
+        container.innerHTML = `<div class="bg-white dark:bg-[#1E293B] rounded-2xl border border-slate-200 dark:border-slate-700 p-8 text-center font-bold text-slate-600 dark:text-slate-300">لا توجد أسئلة في هذا التصنيف 🎉</div>`;
+        return;
+      }
+
+      container.innerHTML = list.map(({ q, idx }) => {
+        const u = state.finalAnswers[q.id];
+        const isGraded = state.finalSubmitted || (state.finalMode === 'instant' && u !== undefined);
+        return renderQuestionCard(q, `سؤال ${idx + 1} / 40`, u, isGraded, 'answerFinal');
+      }).join('');
+    }
+
+    // =========================================================================
+    // 8. INITIALIZATION & SCROLL LISTENER
+    // =========================================================================
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('btnScrollTop');
+      if (window.scrollY > 400) btn.classList.remove('hidden');
+      else btn.classList.add('hidden');
+    });
+
+    window.onload = function () {
+      applyTheme();
+      applyFontScale();
+      updateGlobalArUI();
+      switchTab('ch3');
+    };
+  </script>
+</body>
+</html>
